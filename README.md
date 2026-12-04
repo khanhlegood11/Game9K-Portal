@@ -12,3 +12,14 @@ npm install && npm run dev   # http://localhost:3000 (redirects to /vi)
 
 ## Roadmap
 Loyalty (streak/XP/league), Launchpad, Supabase auth, Capacitor wrapper for iOS/Android.
+
+## Static portal game catalog
+
+The GitHub Pages prototype in `index.html` uses the imported catalog in
+`games/catalog.js` and screenshots in `games/thumbs/`. Run a static server from
+the repository root (for example `python3 -m http.server 8000`) to preview it.
+Run `node --test tests/catalog.test.cjs` to check the imported entries and their
+thumbnails. See `games/README.md` for provenance, the upstream license caveat,
+the one source correction, and sandbox limitations. This static portal is
+separate from the Next.js app described above; its catalog does not automatically
+change the Next.js pages.
