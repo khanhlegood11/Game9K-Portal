@@ -59,5 +59,33 @@
   },
   "culture": {
     "title": "Philosophie GAME9K"
+  },
+  "hub": {
+    "headline": "Choisissez un monde.",
+    "intro": "Découvrez les jeux, aventures et courses OpenGame.",
+    "explore": "Explorer les jeux",
+    "filter": "Choisissez un genre ou cherchez un jeu",
+    "play": "Jouer",
+    "source": "Jeux de",
+    "connection": "Les jeux en ligne nécessitent une connexion.",
+    "hint": "Cliquez pour jouer. Si le jeu ne charge pas, ouvrez sa page.",
+    "restart": "Recommencer",
+    "fullscreen": "Plein écran",
+    "open": "Ouvrir le jeu",
+    "code": "Code source",
+    "controls": "Commandes",
+    "genre": {
+      "all": "All",
+      "arcade": "Arcade",
+      "puzzle": "Puzzle",
+      "racing": "Racing",
+      "shooter": "Shooter",
+      "platformer": "Platformer",
+      "simulation": "Simulation",
+      "strategy": "Strategy",
+      "story": "Story",
+      "horror": "Horror",
+      "casual": "Casual"
+    }
   }
 }

@@ -59,5 +59,33 @@
   },
   "culture": {
     "title": "Философия GAME9K"
+  },
+  "hub": {
+    "headline": "Выберите мир для игры.",
+    "intro": "Откройте игры, приключения и гонки OpenGame.",
+    "explore": "Выбрать игру",
+    "filter": "Выберите жанр или найдите игру",
+    "play": "Играть",
+    "source": "Источник игр",
+    "connection": "Для онлайн-игр требуется интернет.",
+    "hint": "Нажмите на игру, чтобы начать. Если она не загрузилась, откройте страницу источника.",
+    "restart": "Заново",
+    "fullscreen": "На весь экран",
+    "open": "Открыть игру",
+    "code": "Исходный код",
+    "controls": "Управление",
+    "genre": {
+      "all": "All",
+      "arcade": "Arcade",
+      "puzzle": "Puzzle",
+      "racing": "Racing",
+      "shooter": "Shooter",
+      "platformer": "Platformer",
+      "simulation": "Simulation",
+      "strategy": "Strategy",
+      "story": "Story",
+      "horror": "Horror",
+      "casual": "Casual"
+    }
   }
 }

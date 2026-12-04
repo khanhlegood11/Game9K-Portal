@@ -59,5 +59,33 @@
   },
   "culture": {
     "title": "GAME9K 理念"
+  },
+  "hub": {
+    "headline": "选择你的游戏世界。",
+    "intro": "探索 OpenGame 的冒险、益智和竞速游戏。",
+    "explore": "探索游戏",
+    "filter": "选择类型或搜索游戏",
+    "play": "立即玩",
+    "source": "游戏来源",
+    "connection": "在线游戏需要网络连接。",
+    "hint": "点击游戏开始。若无法加载，请打开原页面。",
+    "restart": "重新开始",
+    "fullscreen": "全屏",
+    "open": "打开游戏页面",
+    "code": "源代码",
+    "controls": "操作",
+    "genre": {
+      "all": "All",
+      "arcade": "Arcade",
+      "puzzle": "Puzzle",
+      "racing": "Racing",
+      "shooter": "Shooter",
+      "platformer": "Platformer",
+      "simulation": "Simulation",
+      "strategy": "Strategy",
+      "story": "Story",
+      "horror": "Horror",
+      "casual": "Casual"
+    }
   }
 }
