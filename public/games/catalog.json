@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "glyph-garden",
+    "title": "Glyph Garden",
+    "description": "Trade petals. Trigger cascading blooms. Reach 2,200 points in 24 moves to wake the forgotten moon garden.",
+    "controls": "Click two adjacent blooms or swipe to swap · arrows select, Space / Enter confirm · P / Esc pause · R restart",
+    "genre": "puzzle",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Jardin des glyphes",
+        "description": "Échangez les fleurs, déclenchez des cascades et atteignez 2 200 points en 24 coups pour réveiller le jardin lunaire oublié.",
+        "controls": "Cliquez deux fleurs voisines ou balayez pour échanger. Flèches : choisir ; Space/Enter : confirmer. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "文字の庭",
+        "description": "花びらを交換して連鎖を起こし、24手で2,200点を獲得して月の庭を目覚めさせよう。",
+        "controls": "隣り合う花を2つクリック、またはスワイプで交換。矢印で選択、Space／Enter で決定。P／Esc で一時停止、R で再開。"
+      },
+      "ko": {
+        "title": "문자의 정원",
+        "description": "꽃잎을 교환해 연쇄 개화를 만들고 24번의 이동으로 2,200점을 얻어 달의 정원을 깨우세요.",
+        "controls": "인접한 꽃 두 개를 클릭하거나 스와이프해 교환합니다. 방향키 선택, Space/Enter 확인. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Сад символов",
+        "description": "Меняйте цветы местами, запускайте каскады и наберите 2200 очков за 24 хода, чтобы разбудить лунный сад.",
+        "controls": "Нажмите два соседних цветка или проведите для обмена. Стрелки: выбор; Space/Enter: подтвердить. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "符花庭园",
+        "description": "在月色下交换花朵，凑齐三朵触发消除，让连锁绽放唤醒沉睡的魔法花园。24 步内获得 2200 分即可通关。",
+        "controls": "点击相邻花朵或滑动交换 · 方向键选择，空格 / 回车确认 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "starlight-bastion",
+    "title": "Starlight Bastion",
+    "description": "Defend a luminous crystal against five waves of voxel invaders. Move, aim and hold the line; between waves, choose the upgrade that keeps your small world alive.",
+    "controls": "WASD / arrows move · Mouse aims + hold click fires · Space auto-aims + fires · Touch: drag to move + auto-fire · FIRE button auto-aims · 1–3 choose upgrades · P / Esc pause · R restart",
+    "genre": "shooter",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Bastion des étoiles",
+        "description": "Défendez un cristal lumineux contre cinq vagues d’envahisseurs en voxels. Déplacez-vous, visez et choisissez des améliorations entre les vagues.",
+        "controls": "WASD/flèches : déplacer ; souris : viser, clic maintenu : tirer ; Space : visée/tir auto. Toucher : glisser et tir auto ; FIRE : visée auto ; 1–3 : améliorations. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "星明かりの砦",
+        "description": "光る水晶をボクセルの侵略者5波から守ろう。移動と照準で戦線を保ち、波の間に強化を選ぼう。",
+        "controls": "WASD／矢印で移動、マウス照準・長押し射撃、Space 自動照準・射撃。タッチドラッグで移動と自動射撃、FIRE で自動照準。1–3 強化選択、P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "별빛 요새",
+        "description": "빛나는 수정을 복셀 침략자 다섯 차례의 공격에서 지키세요. 이동하고 조준하며 전선을 유지하고 공격 사이에 업그레이드를 고르세요.",
+        "controls": "WASD/방향키 이동, 마우스 조준·클릭 유지 사격, Space 자동 조준·사격. 터치 드래그 이동·자동 사격, FIRE 자동 조준. 1–3 업그레이드, P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Звёздный бастион",
+        "description": "Защитите сияющий кристалл от пяти волн воксельных захватчиков. Двигайтесь, цельтесь и выбирайте улучшения между волнами.",
+        "controls": "WASD/стрелки: движение; мышь: прицел и удержание клика для огня; Space: автоматически. Сенсорное перетаскивание: движение и автоогонь; FIRE: автонаведение; 1–3: улучшения. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "星辉堡垒",
+        "description": "守护发光的晶核，击退五波体素敌人。边移动边瞄准射击，每波结束后选择升级，让这座小小的堡垒继续闪耀。",
+        "controls": "WASD / 方向键移动 · 鼠标瞄准并按住左键射击 · 空格自动瞄准射击 · 触屏拖动移动并自动开火 · FIRE 按钮自动瞄准射击 · 1–3 选择升级 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "lantern-hop",
+    "title": "Lantern Hop",
+    "description": "Guide a scarf-wearing pixel fox across layered moonlit rooftops. Double-jump the gaps and gather glowing paper lanterns in an endless night run.",
+    "controls": "Space / Up / W / click / tap jump · hold for height · jump again in air · P / Esc pause · R restart",
+    "genre": "platformer",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Saut de lanterne",
+        "description": "Guidez un renard pixelisé à écharpe sur des toits au clair de lune. Double-sautez et récoltez des lanternes lumineuses dans une course nocturne infinie.",
+        "controls": "Space/Haut/W/clic/toucher : sauter ; maintenir : plus haut ; sauter encore en l’air : double saut. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "ランタンジャンプ",
+        "description": "マフラーを巻いたピクセルの狐を操り、月夜の屋根を二段ジャンプしながら光る提灯を集めよう。",
+        "controls": "Space／上矢印／W／クリック／タップでジャンプ。長押しで高く、空中でもう一度押すと二段ジャンプ。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "등불 점프",
+        "description": "목도리를 두른 픽셀 여우로 달빛 지붕을 달리세요. 이중 점프로 틈을 넘고 빛나는 종이등을 모으는 끝없는 야간 달리기입니다.",
+        "controls": "Space/위 방향키/W/클릭/탭 점프. 길게 누르면 높게, 공중에서 다시 누르면 이중 점프. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Прыжки с фонарём",
+        "description": "Ведите пиксельного лиса в шарфе по лунным крышам. Прыгайте дважды и собирайте бумажные фонари в бесконечном ночном забеге.",
+        "controls": "Space/Вверх/W/клик/касание: прыжок; удержание: выше; повтор в воздухе: двойной прыжок. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "灯笼跳跃",
+        "description": "带着围巾的像素小狐狸在月光屋顶上奔跑。二段跳越过缺口，收集发光的纸灯笼，夜跑没有尽头。",
+        "controls": "空格 / ↑ / W / 点击 跳跃 · 按住跳更高 · 空中再按一次二段跳 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "skyline-courier",
+    "title": "Skyline Courier",
+    "description": "One courier. Three last deliveries. Run, leap and kick off walls to deliver all three parcels in 90 seconds.",
+    "controls": "A / D or arrows move · W / Up / Space jump and wall-jump · mouse/touch hold direction pads and tap Jump · P / Esc pause · R restart",
+    "genre": "platformer",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Coursier du ciel",
+        "description": "Un coursier, trois dernières livraisons. Courez, sautez et rebondissez sur les murs pour livrer les trois colis en 90 secondes.",
+        "controls": "A/D/flèches : déplacer ; W/Haut/Space : saut et saut mural. Pavés directionnels et bouton de saut tactiles. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "天空の配達人",
+        "description": "最後の配達は3件。走り、跳び、壁を蹴って90秒以内にすべての荷物を届けよう。",
+        "controls": "A／D／矢印で移動、W／上矢印／Space でジャンプ・壁ジャンプ。タッチ方向パッドとジャンプにも対応。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "하늘 배달부",
+        "description": "배달원 한 명과 마지막 배달 세 건. 달리고 뛰며 벽을 차고 90초 안에 소포 세 개를 모두 배달하세요.",
+        "controls": "A/D/방향키 이동, W/위 방향키/Space 점프·벽 점프. 터치 방향 패드와 점프 버튼 지원. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Небесный курьер",
+        "description": "Один курьер, три последние доставки. Бегите, прыгайте и отталкивайтесь от стен, чтобы доставить три посылки за 90 секунд.",
+        "controls": "A/D/стрелки: движение; W/Вверх/Space: прыжок и прыжок от стены. Сенсорные направления и прыжок. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "天际快递员",
+        "description": "穿过霓虹雨夜，在屋顶间奔跑、跳跃和蹬墙，90 秒内将三个包裹送达城市高处。",
+        "controls": "A / D 或方向键移动 · W / 上方向键 / 空格跳跃、蹬墙跳 · 鼠标或触屏按住方向按钮，点击跳跃 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "tidebreaker",
+    "title": "Tidebreaker",
+    "description": "Race a speedboat through a storm-lashed archipelago. Jump wave crests, dodge reefs and reach at least six of eight checkpoints before the tide runs out.",
+    "controls": "A / D or arrows steer · W accelerates · S brakes · Space jumps · Mouse: hold and steer · Touch: drag to steer or use buttons · P / Esc pause · R restart",
+    "genre": "racing",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Brise-vagues",
+        "description": "Pilotez un hors-bord entre des îles sous la tempête. Sautez les vagues, évitez les récifs et atteignez au moins six des huit points avant la fin du temps.",
+        "controls": "A/D/flèches : diriger ; W : accélérer ; S : freiner ; Space : sauter. Souris maintenue ou glisser/boutons tactiles. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "波を切り裂く者",
+        "description": "嵐の群島でスピードボートを操り、波を跳び、岩礁を避け、時間内に8か所中6か所以上のチェックポイントへ到達しよう。",
+        "controls": "A／D／矢印で操舵、W 加速、S ブレーキ、Space ジャンプ。マウス長押しやタッチドラッグ、画面ボタンにも対応。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "파도를 가르는 자",
+        "description": "폭풍우 섬 사이에서 쾌속정을 몰고 파도를 뛰어넘고 암초를 피해 시간 안에 여덟 체크포인트 중 여섯 곳 이상에 도달하세요.",
+        "controls": "A/D/방향키 조향, W 가속, S 제동, Space 점프. 마우스 누르기와 터치 드래그·화면 버튼 지원. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Волнорез",
+        "description": "Ведите катер через штормовой архипелаг. Прыгайте на волнах, избегайте рифов и пройдите минимум шесть из восьми точек до конца времени.",
+        "controls": "A/D/стрелки: курс; W: газ; S: тормоз; Space: прыжок. Удержание мыши или сенсорное перетаскивание/кнопки. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "破潮者",
+        "description": "驾驶快艇穿越风暴群岛。跃过浪尖、避开暗礁，在倒计时结束前通过八个检查点中的至少六个。",
+        "controls": "A / D 或左右方向键转向 · W 加速 · S 减速 · 空格跳浪 · 鼠标按住移动转向 · 触屏拖动或使用按钮 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "comet-guard",
+    "title": "Comet Guard",
+    "description": "Defend a luminous orbital station in a painted starfield. Fly an interceptor, shatter molten comets and survive escalating waves.",
+    "controls": "WASD / arrows move · mouse aim + hold click fire · Space auto-aim + fire · touch drag to fly + auto-fire · P / Esc pause · R restart",
+    "genre": "shooter",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Gardien des comètes",
+        "description": "Défendez une station orbitale lumineuse. Pilotez un intercepteur, brisez les comètes en fusion et résistez à des vagues croissantes.",
+        "controls": "WASD/flèches : déplacer ; souris : viser ; clic maintenu : tirer. Space : visée et tir automatiques. Glisser au toucher : déplacement et tir auto. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "彗星の守護者",
+        "description": "星空の軌道ステーションを守ろう。迎撃機で溶岩の彗星を砕き、激しくなる攻撃を生き延びよう。",
+        "controls": "WASD／矢印で移動、マウスで照準、長押しで射撃。Space は自動照準・射撃。タッチはドラッグ移動・自動射撃。P／Esc で一時停止、R で再開。"
+      },
+      "ko": {
+        "title": "혜성 수호자",
+        "description": "별빛 속 궤도 정거장을 지키세요. 요격기를 조종해 용암 혜성을 부수고 점점 거세지는 공격을 버티세요.",
+        "controls": "WASD/방향키 이동, 마우스 조준, 클릭 유지 사격. Space 자동 조준·사격. 터치 드래그 이동·자동 사격. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Страж комет",
+        "description": "Защитите сияющую орбитальную станцию. Управляйте перехватчиком, разбивайте раскалённые кометы и выдерживайте всё более сильные волны.",
+        "controls": "WASD/стрелки: движение; мышь: прицел; удержание клика: огонь. Space: автонаведение и огонь. Сенсорное перетаскивание: полёт и автоогонь. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "彗星守卫",
+        "description": "守护星空中发光的轨道空间站。驾驶拦截机击碎熔岩彗星，撑过一波比一波猛的攻势。",
+        "controls": "WASD / 方向键移动 · 鼠标瞄准、按住左键开火 · 空格自动瞄准开火 · 触屏拖动飞行并自动开火 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "harbor-skirmish",
+    "title": "Harbor Skirmish",
+    "description": "A hand-drawn 3D first-person shooter on a tiny curved island. Run, double jump, slide, dash and grapple across Seabreeze Harbor while you fend off the rabbit invasion.",
+    "controls": "WASD move · mouse look · click fire · Space jump / double jump · Shift dash · Ctrl / C slide · E grapple · Esc pause · touch controls on phones",
+    "genre": "shooter",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Escarmouche au port",
+        "description": "Un FPS 3D dessiné sur une petite île courbe. Courez, double-sautez, glissez et utilisez dash et grappin au port pour repousser les lapins.",
+        "controls": "WASD : déplacement ; souris : vue ; clic : tir ; Space : saut/double saut ; Shift : dash ; Ctrl/C : glissade ; E : grappin ; Esc : pause. Commandes tactiles sur mobile."
+      },
+      "ja": {
+        "title": "港の小競り合い",
+        "description": "小さな曲面の島を舞台にした手描き風3D FPS。港を走り、二段ジャンプ、スライド、ダッシュ、グラップルでウサギの侵略を防ごう。",
+        "controls": "WASD 移動、マウス視点、クリック射撃、Space ジャンプ／二段ジャンプ、Shift ダッシュ、Ctrl／C スライド、E グラップル、Esc 一時停止。スマートフォンはタッチ操作。"
+      },
+      "ko": {
+        "title": "항구 전투",
+        "description": "작고 굽은 섬의 손그림풍 3D FPS입니다. 항구를 달리고 이중 점프, 슬라이드, 대시와 그래플로 토끼의 침략을 막으세요.",
+        "controls": "WASD 이동, 마우스 시점, 클릭 사격, Space 점프/이중 점프, Shift 대시, Ctrl/C 슬라이드, E 그래플, Esc 일시 정지. 휴대폰은 터치 조작."
+      },
+      "ru": {
+        "title": "Схватка в гавани",
+        "description": "Рисованный 3D-шутер от первого лица на маленьком изогнутом острове. Бегайте, прыгайте дважды, скользите, делайте рывки и используйте крюк против кроликов в гавани.",
+        "controls": "WASD: движение; мышь: обзор; клик: огонь; Space: прыжок/двойной; Shift: рывок; Ctrl/C: скольжение; E: крюк; Esc: пауза. На телефоне — сенсорное управление."
+      },
+      "zh-CN": {
+        "title": "海港突击",
+        "description": "手绘风 3D 第一人称射击，战场是一座弯曲的小岛。跑酷、二段跳、滑铲、冲刺、钩索全都有，守住海风港，打退兔子大军。",
+        "controls": "WASD 移动 · 鼠标转视角 · 点击射击 · 空格跳跃 / 二段跳 · Shift 冲刺 · Ctrl / C 滑铲 · E 钩索 · Esc 暂停 · 手机支持触屏操作"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "jingyang-ridge",
+    "title": "Jingyang Ridge",
+    "description": "Wu Song meets the white-browed tiger on Jingyang Ridge, painted in ink wash. Read the pounce, swipe and tail-sweep tells, dodge into a safe lane and punish the tiger while it recovers.",
+    "controls": "Left / Right or A / D dodge · Space / J / click strike · touch buttons on phones · P / Esc pause · R restart",
+    "genre": "arcade",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Col de Jingyang",
+        "description": "Wu Song affronte le tigre sur la crête de Jingyang, peinte à l’encre. Lisez ses bonds, griffes et coups de queue, esquivez puis ripostez.",
+        "controls": "Gauche/droite ou A/D : esquiver ; Space/J/clic : frapper. Boutons tactiles sur mobile. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "景陽岡",
+        "description": "水墨画の景陽岡で武松と虎が対決。飛びかかり、爪、尾の予兆を読み、安全な列へ避けて反撃しよう。",
+        "controls": "左右矢印／A／D で回避、Space／J／クリックで攻撃。スマートフォンは画面ボタン。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "경양강",
+        "description": "수묵화 경양강에서 무송과 호랑이가 대결합니다. 덮치기, 할퀴기와 꼬리 공격을 읽고 안전한 칸으로 피한 뒤 반격하세요.",
+        "controls": "좌우 방향키/A/D 회피, Space/J/클릭 공격. 휴대폰은 화면 버튼. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Перевал Цзинъян",
+        "description": "У Сун встречает тигра на перевале Цзинъян в стиле тушевой живописи. Читайте прыжки, когти и взмахи хвоста, уклоняйтесь и контратакуйте.",
+        "controls": "Влево/вправо или A/D: уклонение; Space/J/клик: удар. На телефоне — экранные кнопки. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "景阳冈",
+        "description": "水墨风《水浒传》武松打虎。看清猛虎扑、掀、剪的起手，闪到安全的位置，趁它落空时连拳打虎。",
+        "controls": "← → 或 A / D 闪避 · 空格 / J / 点击 出拳 · 手机用屏幕按钮 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "last-light",
+    "title": "Last Light",
+    "description": "Search the abandoned Blackwood school for three keys before your torch fades. Keep the pursuing shade in your beam, replenish your light and unlock the east exit.",
+    "controls": "WASD / arrows to move; mouse to aim. Hold the mouse or drag on touch to walk toward the pointer. Enter / Space to start. P / Escape to pause. R to restart.",
+    "genre": "horror",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "La dernière lumière",
+        "description": "Cherchez trois clés dans l’école Blackwood abandonnée avant que la lampe s’éteigne. Éclairez l’ombre, rechargez la lumière et ouvrez la sortie est.",
+        "controls": "WASD/flèches : déplacer ; souris : viser. Maintenez la souris ou glissez au toucher pour suivre le pointeur. Enter/Space : commencer ; P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "最後の光",
+        "description": "懐中電灯が消える前に廃校で3本の鍵を探そう。追ってくる影を照らし、光を補充して東の出口を開こう。",
+        "controls": "WASD／矢印で移動、マウスで照準。マウス長押しまたはタッチドラッグで指示位置へ歩行。Enter／Space 開始、P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "마지막 빛",
+        "description": "손전등이 꺼지기 전에 버려진 학교에서 열쇠 세 개를 찾으세요. 쫓아오는 그림자를 비추고 빛을 보충해 동쪽 출구를 여세요.",
+        "controls": "WASD/방향키 이동, 마우스 조준. 클릭 유지 또는 터치 드래그로 포인터 쪽 이동. Enter/Space 시작, P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Последний свет",
+        "description": "Найдите три ключа в заброшенной школе Блэквуд, пока фонарь не погас. Освещайте преследующую тень, пополняйте свет и откройте восточный выход.",
+        "controls": "WASD/стрелки: движение; мышь: прицел. Удерживайте мышь или тяните на экране, чтобы идти к указателю. Enter/Space: старт; P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "最后的光",
+        "description": "在废弃的黑木学校里，手电熄灭前找到三把钥匙。用光束逼退追来的暗影，补充电量，打开东侧出口。",
+        "controls": "WASD / 方向键移动，鼠标瞄准手电；按住鼠标或触屏拖动朝指针方向走 · Enter / 空格开始 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "lighthouse-log",
+    "title": "Lighthouse Log",
+    "description": "Keep a lighthouse alive through seven stormy nights. Spend the last fuel, answer impossible calls and decide whose names will make it into the morning log.",
+    "controls": "Mouse / touch: select a choice · 1–3 choose · Enter continues · Read each consequence before deciding. Your supplies and earlier rescues change later outcomes. · P / Esc pause · R restart",
+    "genre": "story",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Journal du phare",
+        "description": "Gardez un phare en vie durant sept nuits de tempête. Gérez le dernier carburant, répondez à des appels impossibles et choisissez les noms du journal matinal.",
+        "controls": "Souris/toucher ou 1–3 : choisir ; Enter : continuer. Réserves et sauvetages précédents changent les conséquences. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "灯台日誌",
+        "description": "嵐の7夜、灯台を守ろう。残りの燃料を使い、不可解な通信に応え、朝の記録に残る名前を選ぼう。",
+        "controls": "マウス／タッチまたは1–3で選択、Enter で続行。物資と以前の救助が後の結果を変えます。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "등대 일지",
+        "description": "폭풍우 속 일곱 밤 동안 등대를 지키세요. 남은 연료를 쓰고 불가능한 호출에 답하며 아침 기록에 남을 이름을 고르세요.",
+        "controls": "마우스/터치 또는 1–3 선택, Enter 계속. 보급품과 이전 구조가 이후 결과를 바꿉니다. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Дневник маяка",
+        "description": "Поддерживайте маяк семь штормовых ночей. Распределяйте остатки топлива, отвечайте на невозможные вызовы и выбирайте имена для утреннего журнала.",
+        "controls": "Мышь/касание или 1–3: выбор; Enter: далее. Запасы и прошлые спасения меняют последствия. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "灯塔手记",
+        "description": "独自守住灯塔，熬过七个风暴之夜。分配最后的燃料，回应海上的求救；你的选择将决定谁能活着等到黎明。",
+        "controls": "鼠标 / 触屏点选选项 · 1–3 选择 · Enter 翻页 · 留意资源消耗与前夜救援对后续事件的影响 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "neon-drift",
+    "title": "Neon Drift",
+    "description": "Take a painted neon night drive on a rain-slick elevated highway. Weave through traffic, recharge your boost and chase a new distance record.",
+    "controls": "Left / Right or A / D steer · Up / W / Space boost · click / tap left or right to steer · touch BOOST · P / Esc pause · R restart",
+    "genre": "racing",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Dérapage néon",
+        "description": "Conduisez sur une autoroute surélevée mouillée aux néons. Évitez le trafic, rechargez le boost et battez votre record de distance.",
+        "controls": "Gauche/droite ou A/D : diriger ; clic/toucher gauche ou droit. Haut/W/Space ou BOOST : accélérer. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "ネオンドリフト",
+        "description": "雨に濡れたネオンの高架道路で車を避け、ブーストを補充し、走行距離の記録を更新しよう。",
+        "controls": "左右矢印／A／D または左右のクリック・タップで操舵。上矢印／W／Space または BOOST で加速。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "네온 드리프트",
+        "description": "비에 젖은 네온 고가도로에서 교통을 피하고 부스트를 충전하며 주행 거리 기록에 도전하세요.",
+        "controls": "좌우 방향키/A/D 또는 좌우 클릭·탭 조향. 위 방향키/W/Space 또는 BOOST 가속. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Неоновый дрифт",
+        "description": "Прокатитесь по мокрой неоновой эстакаде. Объезжайте машины, заряжайте ускорение и побейте рекорд дальности.",
+        "controls": "Влево/вправо или A/D, клик/касание по сторонам: поворот. Вверх/W/Space или BOOST: ускорение. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "霓虹漂移",
+        "description": "雨夜高架上的霓虹夜驰。穿梭车流、蓄满加速，刷新你的最远距离。",
+        "controls": "← → 或 A / D 转向 · ↑ / W / 空格加速 · 点击屏幕左右两侧转向 · 触屏 BOOST 加速 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "night-train",
+    "title": "Night Train Letters",
+    "description": "Three unsent letters, a rain-soaked night train and a journey to the sea. Follow a quiet branching story of estranged sisters, a blue bicycle and the courage to be forgiven.",
+    "controls": "Click / tap choices, or press 1–2. Click the passage or press Space to reveal it; Space again takes the first choice. Tab / Enter for buttons. P / Escape to pause. R to restart.",
+    "genre": "story",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Lettres du train de nuit",
+        "description": "Trois lettres non envoyées, un train de nuit pluvieux et la mer : une histoire à embranchements sur deux sœurs éloignées, un vélo bleu et le pardon.",
+        "controls": "Cliquez/touchez les choix ou 1–2. Cliquez le texte/Space pour révéler ; Space encore pour le premier choix. Tab/Enter : boutons. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "夜行列車の手紙",
+        "description": "出せなかった3通の手紙、雨の夜行列車、海への旅。離れた姉妹と青い自転車、赦しの勇気を描く分岐物語。",
+        "controls": "選択肢をクリック／タップ、または1–2。本文クリック／Space で全文表示、もう一度 Space で最初の選択肢。Tab／Enter でボタン操作。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "야간열차의 편지",
+        "description": "보내지 못한 편지 세 통, 비 내리는 야간열차와 바다로의 여행. 멀어진 자매와 파란 자전거, 용서받을 용기를 다룬 분기 이야기입니다.",
+        "controls": "선택지 클릭/탭 또는 1–2. 본문 클릭/Space로 공개하고 다시 Space로 첫 선택. Tab/Enter 버튼 조작. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Письма ночного поезда",
+        "description": "Три неотправленных письма, дождливый ночной поезд и путь к морю: ветвящаяся история о разлучённых сёстрах, синем велосипеде и прощении.",
+        "controls": "Клик/касание вариантов или 1–2. Клик по тексту/Space: раскрыть; повтор Space: первый вариант. Tab/Enter: кнопки. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "夜行列车的信",
+        "description": "三封没寄出的信、一列雨夜列车、一段去海边的旅程。一个关于疏远的姐妹、一辆蓝色自行车和被原谅的勇气的分支故事。",
+        "controls": "点击选项或按 1–2 · 点击段落或按空格显示全文，再按空格选第一项 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "periscope-depth",
+    "title": "Periscope Depth",
+    "description": "Raise the periscope, lead your torpedo onto a carrier on the horizon, then dive when a destroyer hears you and dodge depth charges on sonar. A whole submarine patrol in one HTML file.",
+    "controls": "Left / Right or A / D turn the periscope · Space / click fire · S / Down dive · arrows steer on sonar · touch buttons on phones · P / Esc pause · R restart",
+    "genre": "shooter",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Profondeurs du périscope",
+        "description": "Visez un porte-avions au périscope, lancez une torpille puis plongez quand un destroyer vous repère. Évitez les grenades sous-marines au sonar.",
+        "controls": "Gauche/droite ou A/D : périscope ; Space/clic : tirer ; S/Bas : plonger ; flèches : diriger au sonar. Boutons tactiles. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "潜望鏡の深淵",
+        "description": "潜望鏡で水平線の空母を狙い、魚雷を放とう。駆逐艦に察知されたら潜航し、ソナーで爆雷を避ける潜水艦哨戒。",
+        "controls": "左右矢印／A／D で潜望鏡、Space／クリックで発射、S／下矢印で潜航、矢印でソナー上の操舵。画面ボタンにも対応。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "잠망경 심연",
+        "description": "잠망경으로 수평선의 항공모함을 겨냥해 어뢰를 발사하세요. 구축함에 들키면 잠수하고 소나에서 폭뢰를 피하는 잠수함 순찰입니다.",
+        "controls": "좌우 방향키/A/D 잠망경 회전, Space/클릭 발사, S/아래 방향키 잠수, 방향키 소나 조향. 휴대폰 화면 버튼 지원. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Глубины перископа",
+        "description": "Прицельтесь перископом в авианосец и пустите торпеду. Погрузитесь, когда эсминец услышит вас, и избегайте глубинных бомб по сонару.",
+        "controls": "Влево/вправо или A/D: перископ; Space/клик: огонь; S/Вниз: погружение; стрелки: курс на сонаре. Сенсорные кнопки. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "潜望深渊",
+        "description": "升起潜望镜，给海平线上的航母算好提前量再发射鱼雷；被驱逐舰听到就立刻下潜，在声呐图里躲开深水炸弹。一个 HTML 文件里的完整潜艇巡航。",
+        "controls": "← → 或 A / D 转动潜望镜 · 空格 / 点击 发射 · S / ↓ 下潜 · 声呐里方向键移动 · 手机用屏幕按钮 · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "rooftop-roast",
+    "title": "Rooftop Roast",
+    "description": "Fly a tiny drone over a city block, collect five coffee beans and land on the café roof to win a free coffee. A promo game any local business can rebrand by editing one SHOP object.",
+    "controls": "Arrows / WASD fly · Q E or Shift / Space climb and descend · touch stick and ▲ ▼ on phones · P / Esc pause · R restart",
+    "genre": "simulation",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Café sur les toits",
+        "description": "Pilotez un petit drone, récoltez cinq grains de café et atterrissez sur le toit du café pour une boisson gratuite. Un jeu promotionnel personnalisable via un objet SHOP.",
+        "controls": "Flèches/WASD : voler ; Q/E ou Shift/Space : monter/descendre. Sur mobile : joystick et ▲▼. P/Esc : pause ; R : recommencer."
+      },
+      "ja": {
+        "title": "屋上カフェ",
+        "description": "小型ドローンで街を飛び、コーヒー豆を5個集めてカフェの屋上に着陸しよう。SHOP オブジェクトの編集で店舗向けに改編できる販促ゲーム。",
+        "controls": "矢印／WASD で飛行、Q／E または Shift／Space で上昇・下降。スマートフォンはスティックと▲▼。P／Esc 一時停止、R 再開。"
+      },
+      "ko": {
+        "title": "옥상 카페",
+        "description": "작은 드론으로 도시를 날아 원두 다섯 개를 모으고 카페 옥상에 착륙해 무료 커피를 얻으세요. SHOP 객체 하나로 상점에 맞게 바꾸는 홍보 게임입니다.",
+        "controls": "방향키/WASD 비행, Q/E 또는 Shift/Space 상승·하강. 휴대폰은 스틱과 ▲▼. P/Esc 일시 정지, R 재시작."
+      },
+      "ru": {
+        "title": "Кафе на крыше",
+        "description": "Летайте на дроне по кварталу, соберите пять кофейных зёрен и сядьте на крышу кафе за бесплатным кофе. Рекламную игру можно адаптировать через один объект SHOP.",
+        "controls": "Стрелки/WASD: полёт; Q/E или Shift/Space: вверх/вниз. На телефоне — джойстик и ▲▼. P/Esc: пауза; R: заново."
+      },
+      "zh-CN": {
+        "title": "屋顶咖啡",
+        "description": "驾驶小无人机飞过街区，收齐 5 颗咖啡豆，降落在咖啡店屋顶就能兑换一杯咖啡。改一个 SHOP 配置，就能换成任何本地小店的推广小游戏。",
+        "controls": "方向键 / WASD 飞行 · Q E 或 Shift / 空格 升降 · 手机用摇杆和 ▲ ▼ · P / Esc 暂停 · R 重开"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "stack-the-moon",
+    "title": "Stack the Moon",
+    "description": "Build a moonlit observatory above the clouds, one perfectly timed stone at a time. Chain perfect landings to restore your tower and climb into the stars.",
+    "controls": "Click, tap or Space to stack. P / Escape to pause. R to restart. Sound starts after your first input.",
+    "genre": "casual",
+    "orientation": "landscape",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Empiler jusqu’à la lune",
+        "description": "Construisez un observatoire au clair de lune au-dessus des nuages. Empilez les pierres au bon moment et enchaînez les poses parfaites pour réparer la tour.",
+        "controls": "Clic/toucher/Space : empiler. P/Esc : pause ; R : recommencer. Le son débute après la première action."
+      },
+      "ja": {
+        "title": "月まで積もう",
+        "description": "雲の上に月夜の天文台を築こう。石を正確に積み、完璧な着地をつなげて塔を修復しながら星へ登ろう。",
+        "controls": "クリック／タップ／Space で積む。P／Esc 一時停止、R 再開。最初の操作後に音が始まります。"
+      },
+      "ko": {
+        "title": "달까지 쌓기",
+        "description": "구름 위에 달빛 천문대를 쌓으세요. 완벽한 타이밍으로 돌을 놓고 연속 착지로 탑을 복구하며 별로 올라가세요.",
+        "controls": "클릭/탭/Space로 쌓기. P/Esc 일시 정지, R 재시작. 첫 입력 뒤 소리가 시작됩니다."
+      },
+      "ru": {
+        "title": "Башня до Луны",
+        "description": "Стройте лунную обсерваторию над облаками. Укладывайте камни вовремя и соединяйте идеальные посадки, чтобы восстанавливать башню и расти к звёздам.",
+        "controls": "Клик/касание/Space: укладка. P/Esc: пауза; R: заново. Звук начинается после первого действия."
+      },
+      "zh-CN": {
+        "title": "叠叠月",
+        "description": "在云上一块一块叠起月光天文台，时机准就完美落位。连续完美落位能修复塔身，一路叠进星空。",
+        "controls": "点击、轻触或空格放下石块 · P / Esc 暂停 · R 重开 · 第一次操作后开启声音"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "castle-crush",
+    "title": "Castle Crush",
+    "description": "Launch three stones per stage, topple timber and stone towers and defeat every guard across four stages.",
+    "controls": "Drag back and down from the sling to aim, then release. Defeat every guard with three stones per stage.",
+    "genre": "casual",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Assaut du château",
+        "description": "Lancez trois pierres par niveau, renversez les tours de bois et de pierre et battez tous les gardes sur quatre niveaux.",
+        "controls": "Tirez la fronde vers l’arrière et le bas, visez et relâchez. Trois pierres par niveau pour tous les gardes."
+      },
+      "ja": {
+        "title": "城砦崩し",
+        "description": "各ステージで3個の石を放ち、木と石の塔を崩して4ステージの衛兵をすべて倒そう。",
+        "controls": "パチンコを後ろ下へ引いて狙い、離して発射。各ステージ3個の石で全衛兵を倒します。"
+      },
+      "ko": {
+        "title": "새총 공성전",
+        "description": "스테이지마다 돌 세 개를 발사해 나무와 돌탑을 무너뜨리고 네 스테이지의 경비병을 모두 쓰러뜨리세요.",
+        "controls": "새총을 뒤쪽 아래로 당겨 조준한 뒤 놓으세요. 스테이지마다 돌 세 개로 모든 경비병을 처치합니다."
+      },
+      "ru": {
+        "title": "Штурм замка",
+        "description": "Запускайте по три камня на этап, рушьте деревянные и каменные башни и победите всех стражей на четырёх этапах.",
+        "controls": "Потяните рогатку назад и вниз, прицельтесь и отпустите. На каждом этапе три камня для всех стражей."
+      },
+      "zh-CN": {
+        "title": "弹弓攻城",
+        "description": "拖动拉弓瞄准、松手投石，击倒木石城塔并清除全部守卫，每关三发，共四关。",
+        "controls": "从弹弓向后下方拖动瞄准，松手发射；每关只有三块石头，清除所有守卫过关。"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "drift-dash",
+    "title": "Drift Dash",
+    "description": "Drift through a scrolling retro circuit and beat three AI rivals across three laps.",
+    "controls": "Hold the left or right side to drift that way; release to straighten. Stay on the road and finish three laps first.",
+    "genre": "racing",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Sprint en dérapage",
+        "description": "Dérapez sur un circuit rétro défilant et battez trois rivaux IA en trois tours.",
+        "controls": "Maintenez le côté gauche ou droit pour déraper, relâchez pour aller droit. Restez sur la route et finissez trois tours en tête."
+      },
+      "ja": {
+        "title": "ドリフトダッシュ",
+        "description": "レトロなコースをドリフトし、3周のレースで3台の AI ライバルに勝とう。",
+        "controls": "左右どちらかを長押ししてドリフト、離すと直進。コースを外れず3周を先に完走します。"
+      },
+      "ko": {
+        "title": "드리프트 질주",
+        "description": "스크롤되는 레트로 서킷을 드리프트하며 세 바퀴 동안 AI 라이벌 세 대를 이기세요.",
+        "controls": "왼쪽이나 오른쪽을 누르고 있으면 해당 방향으로 드리프트, 놓으면 직진합니다. 도로를 유지하며 세 바퀴를 먼저 완주하세요."
+      },
+      "ru": {
+        "title": "Дрифт-рывок",
+        "description": "Дрифтуйте на ретротрассе и победите трёх соперников ИИ за три круга.",
+        "controls": "Удерживайте левую или правую сторону для дрифта, отпустите для выравнивания. Оставайтесь на дороге и завершите три круга первым."
+      },
+      "zh-CN": {
+        "title": "像素漂移冲刺",
+        "description": "在复古竖屏赛道自动前进，按住左右侧漂移，松手回正，三圈内击败三辆AI赛车。",
+        "controls": "按住屏幕左侧向左漂移，右侧向右漂移，松手回正；跟随弯道并抢先完成三圈。"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "gate-legion",
+    "title": "Gate Legion",
+    "description": "Lead your squad through arithmetic gates and defeat the final army.",
+    "controls": "Drag left and right to choose gates.",
+    "genre": "strategy",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Légion des plaines",
+        "description": "Guidez votre escouade à travers des portes de calcul et battez l’armée finale.",
+        "controls": "Glissez à gauche ou à droite pour choisir les portes."
+      },
+      "ja": {
+        "title": "草原の軍団",
+        "description": "計算ゲートをくぐって部隊を育て、最後の軍勢を倒そう。",
+        "controls": "左右にドラッグしてゲートを選びます。"
+      },
+      "ko": {
+        "title": "초원의 군단",
+        "description": "산술 게이트를 통과하며 부대를 이끌고 마지막 군대를 물리치세요.",
+        "controls": "좌우로 드래그해 게이트를 선택합니다."
+      },
+      "ru": {
+        "title": "Легион степей",
+        "description": "Проведите отряд через арифметические ворота и победите последнюю армию.",
+        "controls": "Перетаскивайте влево и вправо, чтобы выбирать ворота."
+      },
+      "zh-CN": {
+        "title": "草原军团",
+        "description": "拖动军团选择算术门，壮大队伍，在终点击败敌军。",
+        "controls": "左右拖动带领军团"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "lane-turret",
+    "title": "Lane Turret",
+    "description": "Aim an automatic turret, collect upgrade cards and survive ten waves.",
+    "controls": "Drag to aim. Tap one of three upgrade cards.",
+    "genre": "shooter",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Tourelle à trois voies",
+        "description": "Visez avec une tourelle automatique, choisissez des cartes d’amélioration et survivez à dix vagues.",
+        "controls": "Glissez pour viser. Touchez une des trois cartes d’amélioration."
+      },
+      "ja": {
+        "title": "星港の三連砲台",
+        "description": "自動砲塔を狙い、強化カードを集めて10波の敵を生き延びよう。",
+        "controls": "ドラッグで照準を合わせ、3枚の強化カードから1枚をタップします。"
+      },
+      "ko": {
+        "title": "우주항 삼선 포탑",
+        "description": "자동 포탑을 조준하고 업그레이드 카드를 모아 적 열 차례를 버티세요.",
+        "controls": "드래그로 조준하고 업그레이드 카드 세 장 중 하나를 탭하세요."
+      },
+      "ru": {
+        "title": "Трёхполосная турель",
+        "description": "Направляйте автоматическую турель, выбирайте улучшения и переживите десять волн.",
+        "controls": "Перетаскивайте для прицеливания. Нажмите одну из трёх карт улучшений."
+      },
+      "zh-CN": {
+        "title": "星港三线炮台",
+        "description": "拖动自动炮台瞄准，拾取升级卡三选一，撑过十波敌军。",
+        "controls": "左右拖动瞄准，拾取卡片后三选一升级"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "merge-bakery",
+    "title": "Merge Bakery",
+    "description": "Bake dough, merge matching pastries and serve customer orders to earn $250 within 90 seconds.",
+    "controls": "Tap the oven. Drag matching pastries together. Drag requested pastries onto customers.",
+    "genre": "simulation",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Boulangerie fusion",
+        "description": "Cuisez la pâte, fusionnez les pâtisseries identiques et servez les clients pour gagner 250 dollars en 90 secondes.",
+        "controls": "Touchez le four. Glissez deux pâtisseries identiques ensemble, puis les commandes vers les clients."
+      },
+      "ja": {
+        "title": "合体ベーカリー",
+        "description": "生地を焼き、同じ菓子を合体させて注文に応え、90秒で250ドルを稼ごう。",
+        "controls": "オーブンをタップ。同じ菓子同士をドラッグで合体し、注文された菓子を客へ運びます。"
+      },
+      "ko": {
+        "title": "합성 베이커리",
+        "description": "반죽을 굽고 같은 빵을 합쳐 주문을 처리하며 90초 안에 250달러를 버세요.",
+        "controls": "오븐을 탭하고 같은 빵을 서로 드래그해 합치세요. 주문한 빵을 손님에게 드래그합니다."
+      },
+      "ru": {
+        "title": "Пекарня слияний",
+        "description": "Пеките тесто, объединяйте одинаковую выпечку и выполняйте заказы, чтобы заработать 250 долларов за 90 секунд.",
+        "controls": "Нажмите печь. Перетащите одинаковую выпечку друг к другу, а нужные изделия — клиентам."
+      },
+      "zh-CN": {
+        "title": "合成小烘焙",
+        "description": "点击烤炉制作面团，拖动相同点心合成升级，交付顾客订单，90秒内赚满250金币。",
+        "controls": "点击烤炉出面团；拖动相同点心合成；把顾客要的点心拖给顾客。"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "pin-rescue",
+    "title": "Pin Rescue",
+    "description": "Pull pins to mix water and lava, then deliver gold across five puzzles.",
+    "controls": "Tap pins. Cool lava before releasing gold.",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Sauvetage à goupilles",
+        "description": "Retirez les goupilles pour mélanger eau et lave, puis livrez l’or dans cinq puzzles.",
+        "controls": "Touchez les goupilles. Refroidissez la lave avant de libérer l’or."
+      },
+      "ja": {
+        "title": "ピン抜き救出",
+        "description": "ピンを抜いて水と溶岩を混ぜ、5つのパズルで金を届けよう。",
+        "controls": "ピンをタップ。金を落とす前に溶岩を冷やします。"
+      },
+      "ko": {
+        "title": "핀 뽑기 구조",
+        "description": "핀을 뽑아 물과 용암을 섞고 다섯 퍼즐에서 금을 전달하세요.",
+        "controls": "핀을 탭하세요. 금을 풀기 전에 용암을 식힙니다."
+      },
+      "ru": {
+        "title": "Спасение со штифтами",
+        "description": "Вытаскивайте штифты, смешивайте воду с лавой и доставьте золото в пяти головоломках.",
+        "controls": "Нажимайте штифты. Остудите лаву перед выпуском золота."
+      },
+      "zh-CN": {
+        "title": "熔金拔针",
+        "description": "拔针让水与熔岩混合成石头，再把金币送给小人，挑战五关。",
+        "controls": "点击拔针：先用水冷却熔岩，再放金币"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "sky-runner",
+    "title": "Sky Runner",
+    "description": "Change lanes, gather coins and boost through an accelerating neon course.",
+    "controls": "Drag to change lanes. Three hits ends the run.",
+    "genre": "racing",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Course dans le ciel néon",
+        "description": "Changez de voie, récoltez pièces et boost sur un parcours néon de plus en plus rapide.",
+        "controls": "Glissez pour changer de voie. Trois collisions terminent la course."
+      },
+      "ja": {
+        "title": "ネオンの空を駆ける者",
+        "description": "加速するネオンのコースで車線を変え、コインとブーストを集めよう。",
+        "controls": "ドラッグで車線変更。3回ぶつかると終了します。"
+      },
+      "ko": {
+        "title": "네온 하늘 러너",
+        "description": "점점 빨라지는 네온 코스에서 차선을 바꾸고 동전과 부스트를 모으세요.",
+        "controls": "드래그로 차선을 바꿉니다. 세 번 충돌하면 종료됩니다."
+      },
+      "ru": {
+        "title": "Бег по неоновому небу",
+        "description": "Меняйте полосы, собирайте монеты и ускорение на всё более быстрой неоновой трассе.",
+        "controls": "Перетаскивайте для смены полосы. Три столкновения завершают забег."
+      },
+      "zh-CN": {
+        "title": "霓虹天际跑者",
+        "description": "左右拖动换道，躲避障碍、收集金币和加速道具，撞三次结束。",
+        "controls": "左右拖动换道，躲障碍，三次碰撞结束"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "slime-swell",
+    "title": "Slime Swell",
+    "description": "Eat smaller city objects and outrank three rival slimes in sixty seconds.",
+    "controls": "Drag to eat smaller objects and grow. Rival contact does not reduce your volume.",
+    "genre": "arcade",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Ville de slime",
+        "description": "Mangez les petits objets de la ville et dépassez trois slimes rivaux en soixante secondes.",
+        "controls": "Glissez pour manger plus petit et grandir. Le contact avec un rival ne réduit pas le volume."
+      },
+      "ja": {
+        "title": "スライムの街",
+        "description": "小さな街の物体を食べて成長し、60秒で3体のライバルスライムを上回ろう。",
+        "controls": "ドラッグで移動して自分より小さな物を食べます。ライバルとの接触では体積は減りません。"
+      },
+      "ko": {
+        "title": "슬라임 도시",
+        "description": "작은 도시 물체를 먹어 성장하고 60초 안에 라이벌 슬라임 세 마리를 앞서세요.",
+        "controls": "드래그로 작은 물체를 먹고 성장합니다. 라이벌과 닿아도 부피가 줄지 않습니다."
+      },
+      "ru": {
+        "title": "Город слаймов",
+        "description": "Поглощайте мелкие городские объекты и обгоните трёх слизней-соперников за шестьдесят секунд.",
+        "controls": "Перетаскивайте, чтобы есть меньшие объекты и расти. Столкновение с соперником не уменьшает объём."
+      },
+      "zh-CN": {
+        "title": "史莱姆膨胀城",
+        "description": "拖动史莱姆吞掉较小物体，60 秒内与三个对手争夺体积排名。",
+        "controls": "拖动吞吃小物体成长；接触对手不会损失体积。"
+      }
+    },
+    "externalAssets": true
+  },
+  {
+    "id": "sort-stack",
+    "title": "Sort Stack",
+    "description": "Pour matching top rings between poles, undo mistakes and solve five increasingly complex sorting puzzles.",
+    "controls": "Tap a source pole, then a target pole. Only matching top colors can stack. Tap Undo to reverse a move.",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Tri des couleurs",
+        "description": "Déplacez les anneaux supérieurs de même couleur entre les poteaux, annulez les erreurs et résolvez cinq puzzles croissants.",
+        "controls": "Touchez le poteau source puis la cible. Seules les couleurs du dessus identiques s’empilent. Undo annule un coup."
+      },
+      "ja": {
+        "title": "色分けスタック",
+        "description": "同じ色の上側リングを棒の間で移し、取り消しを使って難しくなる5つの仕分けパズルを解こう。",
+        "controls": "移動元の棒、次に移動先をタップ。上の色が同じ場合のみ積めます。Undo で1手戻します。"
+      },
+      "ko": {
+        "title": "색상 정렬",
+        "description": "같은 색의 위쪽 링을 기둥 사이로 옮기고 실행 취소로 실수를 고치며 점점 복잡한 퍼즐 다섯 개를 푸세요.",
+        "controls": "출발 기둥 다음 목표 기둥을 탭합니다. 위쪽 색이 같을 때만 쌓입니다. Undo로 한 수를 되돌립니다."
+      },
+      "ru": {
+        "title": "Сортировка цветов",
+        "description": "Переносите верхние кольца одного цвета между столбиками, отменяйте ошибки и решите пять усложняющихся сортировок.",
+        "controls": "Нажмите исходный и целевой столбики. Складываются только одинаковые верхние цвета. Undo отменяет ход."
+      },
+      "zh-CN": {
+        "title": "色环归位",
+        "description": "点选起点再点终点，将同色圆环归到一柱，支持撤销，90秒挑战由易到难的五关。",
+        "controls": "点起点柱再点终点柱，同色才能叠放，空柱可接任意颜色；点击撤销回退一步。"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "tilt-temple",
+    "title": "Tilt Temple",
+    "description": "Tilt a floating labyrinth, collect the key and guide a rolling orb to the portal across three timed stages.",
+    "controls": "Hold and drag to tilt; release to brake. Collect the key, then reach the portal.",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "local": false,
+    "i18n": {
+      "fr": {
+        "title": "Temple basculant",
+        "description": "Inclinez un labyrinthe flottant, trouvez la clé et guidez une bille au portail sur trois niveaux chronométrés.",
+        "controls": "Maintenez et glissez pour incliner ; relâchez pour freiner. Prenez la clé puis rejoignez le portail."
+      },
+      "ja": {
+        "title": "傾く神殿",
+        "description": "浮遊迷路を傾けて鍵を集め、3つの時間制限ステージで球をポータルへ導こう。",
+        "controls": "長押ししてドラッグで傾け、離すとブレーキ。鍵を取ってポータルへ向かいます。"
+      },
+      "ko": {
+        "title": "기울어진 사원",
+        "description": "떠 있는 미로를 기울여 열쇠를 모으고 시간제한 스테이지 세 곳에서 구슬을 포털로 이끄세요.",
+        "controls": "누르고 드래그해 기울이고 놓으면 제동합니다. 열쇠를 얻은 뒤 포털에 도착하세요."
+      },
+      "ru": {
+        "title": "Наклонный храм",
+        "description": "Наклоняйте парящий лабиринт, возьмите ключ и приведите шар к порталу на трёх этапах с таймером.",
+        "controls": "Удерживайте и тяните для наклона, отпустите для торможения. Возьмите ключ, затем достигните портала."
+      },
+      "zh-CN": {
+        "title": "倾斜神庙",
+        "description": "拖动倾斜悬浮迷宫，让小球避开陷阱、取得钥匙并进入出口，挑战三关计时星级。",
+        "controls": "按住拖动倾斜迷宫，松手减速。先吃钥匙，再到出口。"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "fruit-gym",
+    "title": "Fruit Gym Tycoon",
+    "description": "Run a bustling retro gym for adorable fruits: drag members onto workout gear, sprint to serve water or wake up sleepy avocados, collect sweat coins, and expand across 7 themed days.",
+    "controls": "Tap or drag waiting fruits onto gym stations, tap service bubbles to assist or wake slackers, tap coins to collect and sweat puddles to mop, and use Upgrade or Fever Bell.",
+    "genre": "simulation",
+    "orientation": "portrait",
+    "local": true,
+    "i18n": {
+      "fr": {
+        "title": "Magnat de la gym fruitée",
+        "description": "Gérez une salle de sport rétro animée pour de délicieux fruits : faites glisser les membres sur les équipements de sport, courrez pour servir de l'eau ou réveillez les avocats somnolents, collectez des pièces et développez votre entreprise au cours de 7 journées thématiques.",
+        "controls": "Tapotez ou faites glisser les fruits en attente sur les appareils de la salle de sport, cliquez sur les bulles de service pour aider ou réveiller ceux qui traînent les pieds, cliquez sur les pièces d’or pour les collecter et sur les flaques de sueur pour les essuyer, et utilisez les fonctionnalités « Mise à niveau » ou « Carillon de fièvre »."
+      },
+      "ja": {
+        "title": "フルーツジム",
+        "description": "可愛らしいフルーツたちのために賑やかなレトロジムを経営しましょう。メンバーをトレーニング機器の上にドラッグして運び、水を運んだり眠そうなアボカドを起こしたりして、スウェットコインを集めながら7つのテーマデイを乗り越えて店舗を拡大していきましょう。",
+        "controls": "待機中のフルーツをジムステーションにタップまたはドラッグして配置し、サービス用のバブルをタップして手助けをしたり怠け者を起こしたりしましょう。コインをタップして収集し、汗だまりをタップして拭き取ります。また、アップグレードやフィーバーベルも活用してください。"
+      },
+      "ko": {
+        "title": "과일 헬스장",
+        "description": "사랑스러운 과일들을 위한 활기찬 레트로 헬스장을 운영해 보세요! 회원들을 운동 기구 위로 끌고 가거나, 물을 가져다주거나, 졸린 아보카도들을 깨워주세요. 땀 동전을 모아서 7가지 테마의 날들을 거치며 사업을 확장해 나가세요.",
+        "controls": "문 앞에 있는 과일들을 헬스장 기기 위로 탭하거나 드래그하세요. 서비스 버블을 탭하면 도와줄 수 있고, 게으른 이들을 깨울 수도 있습니다. 돈을 받으려면 동전을 탭하고, 땀방울을 닦으려면 땀방울을 탭하세요. 또한 업그레이드나 피버 벨도 사용할 수 있습니다."
+      },
+      "ru": {
+        "title": "Фруктовый фитнес-магнат",
+        "description": "Управляйте оживленным ретро-спортзалом для милых фруктов: перетаскивайте их на тренажёры, бегайте подавать воду или будите сонных авокадо, собирайте монеты за пот и расширяйте свой бизнес на протяжении 7 тематических этапов.",
+        "controls": "Нажмите или перетащите ожидающие обработки фрукты на спортивные устройства, нажмите на иконки услуг, чтобы помочь или разбудить лентяев, собирайте монеты и протирайте капли пота; в нижней части экрана можно использовать функции расширения помещения и звонка тревоги."
+      },
+      "zh-CN": {
+        "title": "水果健身房",
+        "description": "复古暖纸手绘风模拟经营小游戏：点按或拖拽可爱水果上器械撸铁暴汗、派店长递水拍醒偷懒牛油果、收金币雇员工扩店，闯过 7 大主题日。",
+        "controls": "点按或拖拽门口水果上器械，点击气泡照料或拍醒偷懒，点击金币收钱、点击汗渍擦干，底部可扩店升级与敲打气钟。"
+      }
+    },
+    "externalAssets": false
+  },
+  {
+    "id": "slacking-evo",
+    "title": "Slacking Evolution",
+    "description": "Drop and merge 11 hilarious office slacking habits—from sipping water to the ultimate Paid-Relaxation King—with a one-tap Boss Coming spreadsheet shield.",
+    "controls": "Drag or move pointer to aim and release to drop; merge matching icons to evolve. Use Pantry Shake, Mark All Read, and the Boss Coming spreadsheet shield anytime.",
+    "genre": "puzzle",
+    "orientation": "portrait",
+    "local": true,
+    "i18n": {
+      "fr": {
+        "title": "L’évolution de la paresse",
+        "description": "Ajoutez et fusionnez 11 habitudes de fainéantise au bureau hilarantes – allant de la simple prise d’eau au statut ultime de « Roi de la Relaxation Rémunérée » – avec un simple clic pour activer le bouclier de feuille de calcul « Le Patron Arrive ».",
+        "controls": "Faites glisser ou déplacez le pointeur pour viser, puis relâchez pour lâcher la cible ; fusionnez les icônes correspondantes pour faire évoluer votre stratégie. Utilisez à tout moment les fonctionnalités « Secouer le placard », « Marquer tout comme lu » ou le bouclier de tableau « Le patron arrive »."
+      },
+      "ja": {
+        "title": "サラリーマンのサボり進化チェーン",
+        "description": "水を飲むといった日常的なオフィスでのサボり習慣から、「有給リラックス王」として進化するまでの11の滑稽な行動を、ワンタップで「ボスが来た」表示のスプレッドシートシールドを使って実行できる。",
+        "controls": "ポインターをドラッグまたは移動して狙いを定め、離すと投下されます。同じ「サボりボール」を合わせて進化させましょう。いつでも「食料室を振る」、「すべて既読にする」、または「ボスが来る」機能を使って一時停止できます。"
+      },
+      "ko": {
+        "title": "일하는 사람들의 게으름 진화 과정",
+        "description": "물을 마시는 것부터 최고의 ‘유급 휴식왕’이 되기까지, 총 11가지 웃기고 재미있는 사무실에서의 게으름 습관들을 한 번의 탭으로 ‘보스 오고 있다’는 가짜 보고서 방어막과 함께 사용해 보세요.",
+        "controls": "포인터를 드래그하거나 이동시켜 조준한 후 놓아서 발사하세요. 같은 ‘모험가들’ 아이콘들을 합쳐서 진화시킬 수 있습니다. 필요할 때마다 ‘식료품 저장실 흔들기’, ‘전체 읽음 표시’, ‘상사 오고 있다’ 스프레드시트 기능을 사용하세요."
+      },
+      "ru": {
+        "title": "Эволюция безделья",
+        "description": "Применяйте 11 смешных привычек офисного лентяйства — от питья воды до статуса «Короля оплачиваемого отдыха» — и используйте однокликовый защитный щит в виде таблицы «Босс идет».",
+        "controls": "Просто перетащите указатель мыши для наведения цели и отпустите его, чтобы сбросить предмет; объединяйте идентичные элементы для их эволюции. В любой момент можете воспользоваться функциями «Потрясти кладовку», «Отметить все как прочитанное» или «Защитный экран в виде таблицы „Босс идет“»."
+      },
+      "zh-CN": {
+        "title": "打工人摸鱼进化链",
+        "description": "复古工位掌机风合成小游戏：拖动投放并合并 11 级职场摸鱼动作，一路进化出「带薪躺平大王」，自带一键「老板来了」伪装表格护盾。",
+        "controls": "拖动瞄准、松手投放并合并相同摸鱼球进化；支持「去茶水间」摇盒、「一键已读」清杂与「老板来了」一键切表格暂停。"
+      }
+    },
+    "externalAssets": false
+  }
+]

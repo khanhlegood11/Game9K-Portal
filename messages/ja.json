@@ -59,5 +59,33 @@
   },
   "culture": {
     "title": "GAME9Kの理念"
+  },
+  "hub": {
+    "headline": "遊びの世界を選ぼう。",
+    "intro": "OpenGameの冒険、パズル、レースを楽しもう。",
+    "explore": "ゲームを探す",
+    "filter": "ジャンルを選ぶかゲームを検索",
+    "play": "プレイ",
+    "source": "ゲームの出典",
+    "connection": "オンラインゲームにはネット接続が必要です。",
+    "hint": "クリックして開始。読み込めない場合は元のページを開いてください。",
+    "restart": "再開",
+    "fullscreen": "全画面",
+    "open": "ゲームを開く",
+    "code": "ソースコード",
+    "controls": "操作方法",
+    "genre": {
+      "all": "All",
+      "arcade": "Arcade",
+      "puzzle": "Puzzle",
+      "racing": "Racing",
+      "shooter": "Shooter",
+      "platformer": "Platformer",
+      "simulation": "Simulation",
+      "strategy": "Strategy",
+      "story": "Story",
+      "horror": "Horror",
+      "casual": "Casual"
+    }
   }
 }
