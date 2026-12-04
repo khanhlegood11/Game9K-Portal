@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Game9K — Chơi game, học thật"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "new": "Mới",
+    "loy": "Chuỗi",
+    "launch": "Launchpad",
+    "k9": "9K"
+  },
+  "cat": {
+    "all": "Tất cả",
+    "math": "Toán",
+    "language": "Ngôn ngữ",
+    "science": "Khoa học",
+    "coding": "Lập trình",
+    "logic": "Logic",
+    "strategy": "Chiến thuật",
+    "skills": "Kỹ năng",
+    "health": "Sức khỏe",
+    "history": "Lịch sử",
+    "allAges": "Mọi tuổi"
+  },
+  "common": {
+    "search": "Tìm game, kỹ năng, chủ đề…",
+    "login": "Đăng nhập",
+    "allAges": "Mọi tuổi",
+    "detail": "Chi tiết game",
+    "verified": "Đã kiểm duyệt",
+    "playNow": "Chơi ngay",
+    "back": "Về trang chủ",
+    "related": "Game liên quan",
+    "xpNote": "Mỗi màn chơi cộng XP và giữ chuỗi ngày của bạn.",
+    "age": "Độ tuổi",
+    "empty": "Không có game phù hợp.",
+    "title": "Game9K — Chơi game, học thật"
+  },
+  "loyalty": {
+    "title": "Hành trình của bạn",
+    "streak": "Chuỗi ngày",
+    "days": "ngày",
+    "note": "Chơi 1 màn mỗi ngày. Dùng 💎 để đóng băng chuỗi.",
+    "quest": "Nhiệm vụ hôm nay: 3 màn bất kỳ",
+    "plus": "+1 màn (+40 XP)",
+    "league": "Giải đấu tuần · Bạc",
+    "you": "Bạn",
+    "badges": "🎖 Tò mò · 🤝 Giữ lời hứa · 🎟 Early Access Launchpad (cấp Vàng)"
+  },
+  "launchpad": {
+    "desc": "Mỗi phiên bản game ứng với một vòng gọi vốn. Đạt mốc là mở khóa bản kế tiếp. Số liệu minh họa.",
+    "support": "Ủng hộ",
+    "r1": "Vòng Hạt giống",
+    "r2": "Vòng Tiền hạt giống",
+    "r3": "Vòng A",
+    "u1": "Mở khóa: màn nhân chia",
+    "u2": "Mở khóa: chế độ 2 người",
+    "u3": "Mở khóa: bản di động"
+  },
+  "culture": {
+    "title": "Triết lý GAME9K"
+  }
+}

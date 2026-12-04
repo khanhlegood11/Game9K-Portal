@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Game9K — Play games, learn for real"
+  },
+  "nav": {
+    "home": "Home",
+    "new": "New",
+    "loy": "Streak",
+    "launch": "Launchpad",
+    "k9": "9K"
+  },
+  "cat": {
+    "all": "All",
+    "math": "Math",
+    "language": "Languages",
+    "science": "Science",
+    "coding": "Coding",
+    "logic": "Logic",
+    "strategy": "Strategy",
+    "skills": "Skills",
+    "health": "Health",
+    "history": "History",
+    "allAges": "All ages"
+  },
+  "common": {
+    "search": "Search games, skills, topics…",
+    "login": "Log in",
+    "allAges": "All ages",
+    "detail": "Game details",
+    "verified": "Verified",
+    "playNow": "Play now",
+    "back": "Back to home",
+    "related": "Related games",
+    "xpNote": "Every level earns XP and keeps your streak alive.",
+    "age": "Age",
+    "empty": "No matching games.",
+    "title": "Game9K — Play games, learn for real"
+  },
+  "loyalty": {
+    "title": "Your journey",
+    "streak": "Day streak",
+    "days": "days",
+    "note": "Play one level a day. Use 💎 to freeze your streak.",
+    "quest": "Today's quest: any 3 levels",
+    "plus": "+1 level (+40 XP)",
+    "league": "Weekly league · Silver",
+    "you": "You",
+    "badges": "🎖 Curious · 🤝 Keep Promises · 🎟 Launchpad Early Access (Gold)"
+  },
+  "launchpad": {
+    "desc": "Each game version matches one funding round. Hit the goal to unlock the next version. Sample data.",
+    "support": "Back it",
+    "r1": "Seed round",
+    "r2": "Pre-seed round",
+    "r3": "Series A",
+    "u1": "Unlocks: multiplication levels",
+    "u2": "Unlocks: 2-player mode",
+    "u3": "Unlocks: mobile version"
+  },
+  "culture": {
+    "title": "GAME9K philosophy"
+  }
+}

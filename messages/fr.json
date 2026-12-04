@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Game9K — Jouez, apprenez vraiment"
+  },
+  "nav": {
+    "home": "Accueil",
+    "new": "Nouveau",
+    "loy": "Série",
+    "launch": "Launchpad",
+    "k9": "9K"
+  },
+  "cat": {
+    "all": "Tout",
+    "math": "Maths",
+    "language": "Langues",
+    "science": "Sciences",
+    "coding": "Code",
+    "logic": "Logique",
+    "strategy": "Stratégie",
+    "skills": "Compétences",
+    "health": "Santé",
+    "history": "Histoire",
+    "allAges": "Tous âges"
+  },
+  "common": {
+    "search": "Rechercher jeux, compétences, sujets…",
+    "login": "Connexion",
+    "allAges": "Tous âges",
+    "detail": "Détails du jeu",
+    "verified": "Validé",
+    "playNow": "Jouer",
+    "back": "Retour à l’accueil",
+    "related": "Jeux similaires",
+    "xpNote": "Chaque niveau rapporte de l’XP et maintient votre série.",
+    "age": "Âge",
+    "empty": "Aucun jeu trouvé.",
+    "title": "Game9K — Jouez, apprenez vraiment"
+  },
+  "loyalty": {
+    "title": "Votre parcours",
+    "streak": "Série de jours",
+    "days": "jours",
+    "note": "Jouez un niveau par jour. Utilisez 💎 pour geler votre série.",
+    "quest": "Quête du jour : 3 niveaux au choix",
+    "plus": "+1 niveau (+40 XP)",
+    "league": "Ligue hebdo · Argent",
+    "you": "Vous",
+    "badges": "🎖 Curieux · 🤝 Parole tenue · 🎟 Accès anticipé Launchpad (Or)"
+  },
+  "launchpad": {
+    "desc": "Chaque version du jeu correspond à un tour de financement. Atteignez l'objectif pour débloquer la suivante. Données fictives.",
+    "support": "Soutenir",
+    "r1": "Tour d'amorçage",
+    "r2": "Tour pré-amorçage",
+    "r3": "Série A",
+    "u1": "Débloque : niveaux de multiplication",
+    "u2": "Débloque : mode 2 joueurs",
+    "u3": "Débloque : version mobile"
+  },
+  "culture": {
+    "title": "Philosophie GAME9K"
+  }
+}

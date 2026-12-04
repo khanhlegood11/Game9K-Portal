@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Game9K — 玩游戏，真学习"
+  },
+  "nav": {
+    "home": "首页",
+    "new": "最新",
+    "loy": "连续",
+    "launch": "Launchpad",
+    "k9": "9K"
+  },
+  "cat": {
+    "all": "全部",
+    "math": "数学",
+    "language": "语言",
+    "science": "科学",
+    "coding": "编程",
+    "logic": "逻辑",
+    "strategy": "策略",
+    "skills": "技能",
+    "health": "健康",
+    "history": "历史",
+    "allAges": "所有年龄"
+  },
+  "common": {
+    "search": "搜索游戏、技能、主题…",
+    "login": "登录",
+    "allAges": "所有年龄",
+    "detail": "游戏详情",
+    "verified": "已审核",
+    "playNow": "立即游玩",
+    "back": "返回首页",
+    "related": "相关游戏",
+    "xpNote": "每通过一关即可获得 XP，并保持连续记录。",
+    "age": "适龄",
+    "empty": "没有匹配的游戏。",
+    "title": "Game9K — 玩游戏，真学习"
+  },
+  "loyalty": {
+    "title": "你的旅程",
+    "streak": "连续天数",
+    "days": "天",
+    "note": "每天玩一关。可用 💎 冻结连续记录。",
+    "quest": "今日任务：任意 3 关",
+    "plus": "+1 关 (+40 XP)",
+    "league": "每周联赛 · 白银",
+    "you": "你",
+    "badges": "🎖 好奇 · 🤝 守信 · 🎟 Launchpad 抢先体验（黄金）"
+  },
+  "launchpad": {
+    "desc": "每个游戏版本对应一轮融资。达成目标即可解锁下一版本。示例数据。",
+    "support": "支持",
+    "r1": "种子轮",
+    "r2": "天使前轮",
+    "r3": "A 轮",
+    "u1": "解锁：乘除法关卡",
+    "u2": "解锁：双人模式",
+    "u3": "解锁：手机版"
+  },
+  "culture": {
+    "title": "GAME9K 理念"
+  }
+}
