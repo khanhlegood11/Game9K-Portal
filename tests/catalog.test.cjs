@@ -26,3 +26,18 @@ test('static page catalog matches the Next.js catalog', () => {
   vm.runInNewContext(fs.readFileSync(path.join(root, 'public/games/catalog.js'), 'utf8'), context);
   assert.equal(JSON.stringify(context.window.GAME_CATALOG), JSON.stringify(catalog));
 });
+
+test('portal UI omits the source name and external game/source links', () => {
+  const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.doesNotMatch(index, /opengame|openExternal|sourceLink|open-design\.ai\/templates\/game/i);
+  for (const file of ['GameBrowser.tsx', 'GamePlayer.tsx', 'GameTile.tsx']) {
+    const component = fs.readFileSync(path.join(root, 'src/components', file), 'utf8');
+    assert.doesNotMatch(component, /opengame|externalUrl|open-design\.ai\/templates\/game/i, file);
+  }
+  for (const locale of ['vi', 'en', 'fr', 'ja', 'zh', 'ko', 'ru']) {
+    const messages = JSON.parse(fs.readFileSync(path.join(root, 'messages', `${locale}.json`), 'utf8'));
+    assert.doesNotMatch(JSON.stringify(messages.hub), /opengame/i, locale);
+    assert.equal(messages.hub.open, undefined);
+    assert.equal(messages.hub.code, undefined);
+  }
+});

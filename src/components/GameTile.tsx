@@ -19,7 +19,7 @@ export default function GameTile({ g }: { g: Game }) {
         <img src={`/games/${g.id}/cover.webp`} alt="" loading="lazy" />
         {preview && <iframe src={gameUrl(g)} sandbox="allow-scripts allow-pointer-lock" title={gameText(g, 'title', locale)} aria-hidden="true" tabIndex={-1} />}
       </div>
-      <div className="game-info"><strong>{gameText(g, 'title', locale)}</strong><span>OpenGame</span><b>{t('play')}</b></div>
+      <div className="game-info"><strong>{gameText(g, 'title', locale)}</strong><b>{t('play')}</b></div>
       <Link className="game-card-link" href={`/games/${g.id}`} aria-label={`${t('play')} ${gameText(g, 'title', locale)}`} />
     </article>
   );

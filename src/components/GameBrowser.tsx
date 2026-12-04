@@ -19,7 +19,7 @@ export default function GameBrowser() {
       <div className="pills">{['all', ...genres].map((c) => (
         <button key={c} className={'pill' + (cat === c ? ' on' : '')} aria-pressed={cat === c} onClick={() => setCat(c)}>{t(`genre.${c}`)}</button>))}</div>
       <div className="game-grid">{list.length ? list.map((g) => <GameTile key={g.id} g={g} />) : <p className="mut">{common('empty')}</p>}</div>
-      <p className="source-note">{t('source')} <a href="https://github.com/khanhlegood11/opengame" target="_blank" rel="noopener noreferrer">OpenGame</a>. {t('connection')}</p>
+      <p className="source-note">{t('connection')}</p>
     </>
   );
 }

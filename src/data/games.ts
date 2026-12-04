@@ -20,6 +20,3 @@ export function gameText(game: Game, field: 'title' | 'description' | 'controls'
 export function gameUrl(game: Game): string {
   return `/games/${game.id}/index.html`;
 }
-export function externalUrl(game: Game): string {
-  return game.local ? gameUrl(game) : `https://open-design.ai/templates/game/${game.id}/`;
-}
