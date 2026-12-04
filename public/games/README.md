@@ -13,8 +13,8 @@ corresponding path on `https://open-design.ai/game-templates/` when the source
 assets were Git LFS pointers rather than actual assets. Those games require
 internet access to load artwork. Sky Runner also reads its tuning JSON via an
 embedded data URL, so it can load within the opaque-origin sandbox. The
-original 25 hosted pages are linked as a
-fallback. The `fruit-gym` and `slacking-evo` directories are bundled without
+portal does not link to the original hosted pages. The `fruit-gym` and
+`slacking-evo` directories are bundled without
 modifications. Their storage falls back to memory and is not persistent. Game
 compatibility and the availability of external artwork can vary.
 
