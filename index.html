@@ -16,6 +16,7 @@ main{max-width:1600px;margin:auto;padding:0 clamp(24px,4vw,64px) 70px}section{di
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.t{position:relative;min-width:0;min-height:206px;display:flex;flex-direction:column;align-items:stretch;text-align:left;border:1px solid var(--line);border-radius:3px;padding:0;background:var(--panel);color:var(--tx);overflow:hidden;transition:transform .12s,border-color .12s}.t:hover{transform:translateY(-3px);border-color:var(--acid)}.tile-art{position:relative;display:flex;align-items:end;min-height:132px;padding:18px;background:linear-gradient(var(--tile-shade),var(--tile-shade)),var(--tile);overflow:hidden}.tile-art:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 3px,var(--overlay) 4px 5px);opacity:.13;pointer-events:none}.tile-num{font:400 50px/1 var(--font-display);color:var(--white);opacity:.9}.tile-top{position:absolute;top:13px;left:14px;right:14px;display:flex;justify-content:space-between;gap:6px;color:var(--white);font-size:11px;font-weight:900;z-index:1}.tile-top span{background:var(--overlay);padding:4px 7px}.tile-body{padding:13px 15px 15px;display:flex;flex-direction:column;gap:3px}.nm{font-size:15px;font-weight:900;line-height:1.25}.tile-cat{font-size:12px;color:var(--mut)}.empty{grid-column:1/-1;padding:30px 0;color:var(--mut)}
 h2{margin:45px 0 18px;font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-.02em}h3{line-height:1.2}.section-desc{color:var(--mut);max-width:660px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}.box{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:22px;line-height:1.6}.box b{color:var(--tx)}.bar{height:9px;background:var(--line);overflow:hidden;margin:13px 0}.bar i{display:block;height:100%;background:var(--acid)}.big2{font-size:32px;font-weight:900;color:var(--acid);margin:8px 0}.k{border-left:4px solid var(--acc);background:var(--panel);padding:20px;margin-bottom:10px}.k:nth-of-type(2){border-color:var(--acid)}.k b{font-size:19px}.k span{display:inline-block;padding:7px 16px 0 0;color:var(--mut);font-size:12px;font-weight:700}.sample-note{color:var(--mut);font-size:12px}.no-js{padding:16px;background:var(--acid);color:var(--dark)}
 dialog{background:var(--panel);color:var(--tx);border:1px solid var(--line);border-radius:3px;max-width:440px;width:calc(100% - 32px);padding:25px}dialog::backdrop{background:var(--overlay)}dialog p{color:var(--mut)}i{font-style:normal}
+#dlg.game-dialog{max-width:640px;max-height:calc(100dvh - 24px);overflow-y:auto}.game-stage{border:1px solid var(--line);background:var(--bg);padding:clamp(16px,4vw,28px);margin:18px 0}.game-stage h3{margin:0 0 8px;font-size:22px}.game-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--mut);font-size:13px}.game-question{font-size:clamp(28px,6vw,46px);font-weight:900;text-align:center;margin:20px 0;line-height:1.2;overflow-wrap:anywhere}.game-answers,.memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.game-choice,.memory-card{min-height:56px;border:1px solid var(--line);background:var(--panel2);color:var(--tx);border-radius:3px;font-weight:900;font-size:17px}.game-choice:hover:not(:disabled),.memory-card:hover:not(:disabled){border-color:var(--acid)}.game-choice:disabled,.memory-card:disabled{cursor:default}.game-choice.correct,.memory-card.matched{background:var(--acid);color:var(--dark);border-color:var(--acid)}.game-choice.wrong{border-color:var(--acc);color:var(--acc)}.memory-grid{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:18px}.memory-card{min-height:68px;font-size:25px}.game-feedback{min-height:26px;font-weight:700}.game-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.tile-status{color:var(--acid);font-size:12px;font-weight:700}.tile-status.soon{color:var(--mut)}
 @media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.me{display:none}.top select{margin-left:auto}}
 @media(max-width:700px){.side{inset:auto 0 0;width:100%;height:auto;min-height:66px;flex-direction:row;justify-content:space-around;align-items:stretch;padding:5px 4px calc(5px + env(safe-area-inset-bottom,0px));border-right:0;border-top:1px solid var(--line)}.side .lg,.side-note{display:none}.side button{width:auto;flex:1;min-width:0;min-height:51px;text-align:center;border-left:0;border-top:3px solid transparent;padding:6px 2px;font-size:11px;line-height:1.2}.side button.on,.side button:hover{border-left:0;border-top-color:var(--acc)}.wrap{margin-left:0;padding-bottom:80px}.top{padding:12px 18px;gap:8px;flex-wrap:wrap}.search{max-width:none;flex:1 1 100%;order:2}.top select{margin-left:0;flex:1}.top .btn{min-height:42px}.intro{grid-template-columns:1fr;padding:37px 0 28px;gap:20px}.intro h1{font-size:clamp(36px,10vw,54px)}.intro-mark{display:none}main{padding:0 18px 40px}.catalog-head{margin-top:27px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.t{min-height:180px}.tile-art{min-height:110px}.tile-num{font-size:39px}.tile-body{padding:12px}.nm{font-size:14px}h2{font-size:24px}}
 @media(max-width:350px){.grid{grid-template-columns:1fr}.side button{font-size:10px}}
@@ -56,7 +57,7 @@ var G=[["Toán Phi Thuyền","🚀","Toán","12+","#3b5bff",1],["Từ Vựng R�
 var cat="Tất cả",age="Mọi tuổi";
 var cats=["Tất cả","Toán","Ngôn ngữ","Khoa học","Lập trình","Logic","Chiến thuật","Kỹ năng","Sức khỏe","Lịch sử"],ages=["Mọi tuổi","12+","16+","18+"];
 function pills(id,list,cur,fn){document.getElementById(id).innerHTML=list.map(function(x){return '<button class="pill'+(x===cur?' on':'')+'" aria-pressed="'+(x===cur)+'" onclick="'+fn+'(\''+x+'\')">'+T('x:'+x)+'</button>'}).join('')}
-function tile(g){var number=String(G.findIndex(function(item){return item[0]===g[0]})+1).padStart(2,'0');return '<button type="button" class="t" style="--tile:'+g[4]+'" onclick="play(\''+g[0]+'\')"><span class="tile-art"><span class="tile-top"><span>9K</span><span>'+g[3]+'</span></span><span class="tile-num">'+number+'</span></span><span class="tile-body"><span class="nm">'+g[0]+'</span><span class="tile-cat">'+T('x:'+g[2])+'</span></span></button>'}
+function tile(g){var number=String(G.findIndex(function(item){return item[0]===g[0]})+1).padStart(2,'0');return '<button type="button" class="t" style="--tile:'+g[4]+'" onclick="play(\''+g[0]+'\')"><span class="tile-art"><span class="tile-top"><span>9K</span><span>'+g[3]+'</span></span><span class="tile-num">'+number+'</span></span><span class="tile-body"><span class="nm">'+g[0]+'</span><span class="tile-cat">'+T('x:'+g[2])+'</span><span class="tile-status'+(PLAYABLE[g[0]]?'':' soon')+'">'+T(PLAYABLE[g[0]]?'playNow':'comingSoon')+'</span></span></button>'}
 function draw(){var s=document.getElementById('q').value.toLowerCase();pills('pc',cats,cat,'setC');pills('pa',ages,age,'setA');
 var L=G.filter(function(g){return(cat==="Tất cả"||g[2]===cat)&&(age==="Mọi tuổi"||g[3]===age)&&(g[0]+g[2]).toLowerCase().indexOf(s)>-1});
 document.getElementById('g').innerHTML=L.length?L.map(tile).join(''):'<p class="empty">'+T('empty')+'</p>';
@@ -66,8 +67,71 @@ var R=[["Mầm Chữ","v0.3 Beta","r1",42,60,"u1"],["Khu Vườn Hóa Học","v0
 function renderLP(){document.getElementById('lp').innerHTML=R.map(function(r){var p=Math.round(r[3]/r[4]*100);return '<div class="box"><b>'+r[0]+'</b> · '+r[1]+'<br><small style="color:var(--mut)">'+T(r[2])+'</small><div class="bar"><i style="width:'+p+'%"></i></div>'+r[3]+'M / '+r[4]+'M VND · '+p+'%<p style="color:var(--mut);font-size:13px">'+T(r[5])+'</p><button class="btn" onclick="modal(\'<h3>'+r[0]+'</h3>\')">'+T('support')+'</button></div>'}).join('')}
 var xp=1240,done=1,dlg=document.getElementById('dlg');
 function fmt(n){return n.toLocaleString('vi-VN')}function upd(){document.getElementById('xp').textContent=fmt(xp);document.getElementById('lx').textContent=fmt(xp)}
-function modal(h){document.getElementById('dc').innerHTML=h;dlg.showModal()}
-function play(n){xp+=20;upd();modal('<h3>▶ '+n+'</h3><p>'+T('play')+'</p><b>+20 XP</b>')}
+var PLAYABLE={'Toán Phi Thuyền':'math','Từ Vựng Rừng Xanh':'words','Đấu Trường Logic':'memory'};
+var game=null,gameTimer=null;
+function modal(h){document.getElementById('dc').innerHTML=h;dlg.classList.remove('game-dialog');if(!dlg.open)dlg.showModal()}
+function play(n){
+  if(!PLAYABLE[n]){modal('<h3>'+n+'</h3><p>'+T('unavailable')+'</p>');return}
+  stopGame();game={name:n,type:PLAYABLE[n],round:0,score:0,finished:false};
+  dlg.classList.add('game-dialog');if(!dlg.open)dlg.showModal();
+  if(game.type==='memory')startMemory();else nextQuestion();
+}
+function stopGame(){if(gameTimer){clearTimeout(gameTimer);gameTimer=null}game=null}
+dlg.addEventListener('close',stopGame);
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var WORDS=[['mèo','cat'],['cây','tree'],['sách','book'],['mặt trời','sun'],['nước','water'],['chim','bird'],['nhà','house'],['cá','fish'],['táo','apple'],['trăng','moon']];
+function nextQuestion(){
+  if(!game||game.finished)return;
+  if(game.round===5){finishGame();return}
+  game.round++;
+  var question,answer,options;
+  if(game.type==='math'){
+    var a=2+Math.floor(Math.random()*10),b=2+Math.floor(Math.random()*9),multiply=Math.random()<.5;
+    answer=multiply?a*b:a+b;question=a+(multiply?' × ':' + ')+b+' = ?';
+    options=[answer];while(options.length<4){var candidate=answer+Math.floor(Math.random()*13)-6;if(candidate>=0&&options.indexOf(candidate)<0)options.push(candidate)}
+  }else{
+    if(!game.words)game.words=shuffle(WORDS.slice()).slice(0,5);
+    var word=game.words[game.round-1];answer=word[1];question=word[0];
+    options=[answer].concat(shuffle(WORDS.filter(function(w){return w[1]!==answer}).map(function(w){return w[1]})).slice(0,3));
+  }
+  game.answer=String(answer);game.answered=false;
+  document.getElementById('dc').innerHTML='<div class="game-stage"><h3>'+game.name+'</h3><p>'+T(game.type==='math'?'mathInstructions':'wordInstructions')+'</p><div class="game-meta"><span>'+T('round')+' '+game.round+' / 5</span><span>'+T('score')+': '+game.score+'</span></div><div class="game-question">'+question+'</div><div class="game-answers">'+shuffle(options).map(function(option){return '<button type="button" class="game-choice" onclick="answerQuestion(this)">'+option+'</button>'}).join('')+'</div><p class="game-feedback" id="game-feedback" aria-live="polite"></p><div class="game-actions" id="game-actions"></div></div>';
+  document.querySelector('.game-choice').focus();
+}
+function answerQuestion(button){
+  if(!game||game.answered||game.finished)return;game.answered=true;
+  var correct=button.textContent===game.answer;if(correct)game.score++;
+  document.querySelectorAll('.game-choice').forEach(function(choice){choice.disabled=true;if(choice.textContent===game.answer)choice.classList.add('correct')});
+  if(!correct)button.classList.add('wrong');
+  document.getElementById('game-feedback').textContent=correct?T('correct'):T('incorrect')+' '+game.answer;
+  document.getElementById('game-actions').innerHTML='<button type="button" class="btn" onclick="nextQuestion()">'+T(game.round===5?'seeResult':'next')+'</button>';
+  document.querySelector('#game-actions button').focus();
+}
+function startMemory(){
+  game.deck=shuffle(['●','◆','▲','★','♥','■','●','◆','▲','★','♥','■']);game.open=[];game.matched=[];game.moves=0;game.locked=false;
+  document.getElementById('dc').innerHTML='<div class="game-stage"><h3>'+game.name+'</h3><p>'+T('memoryInstructions')+'</p><div class="game-meta"><span id="memory-pairs">'+T('pairs')+': 0 / 6</span><span id="memory-moves">'+T('moves')+': 0</span></div><div class="memory-grid">'+game.deck.map(function(_,i){return '<button type="button" class="memory-card" aria-label="'+T('card')+' '+(i+1)+'" onclick="flipCard('+i+')">?</button>'}).join('')+'</div><p class="game-feedback" id="game-feedback" aria-live="polite"></p></div>';
+}
+function flipCard(i){
+  if(!game||game.finished||game.locked||game.open.indexOf(i)!==-1||game.matched.indexOf(i)!==-1)return;
+  var cards=document.querySelectorAll('.memory-card');cards[i].textContent=game.deck[i];cards[i].setAttribute('aria-label',T('card')+' '+(i+1)+': '+game.deck[i]);game.open.push(i);
+  if(game.open.length<2)return;
+  game.moves++;document.getElementById('memory-moves').textContent=T('moves')+': '+game.moves;
+  var first=game.open[0],second=game.open[1];
+  if(game.deck[first]===game.deck[second]){
+    game.matched.push(first,second);game.open=[];cards[first].classList.add('matched');cards[second].classList.add('matched');cards[first].disabled=cards[second].disabled=true;
+    document.getElementById('memory-pairs').textContent=T('pairs')+': '+game.matched.length/2+' / 6';document.getElementById('game-feedback').textContent=T('match');
+    if(game.matched.length===12){game.locked=true;gameTimer=setTimeout(function(){gameTimer=null;if(game)finishGame()},500)}
+  }else{
+    game.locked=true;document.getElementById('game-feedback').textContent=T('tryAgain');
+    gameTimer=setTimeout(function(){gameTimer=null;if(!game)return;[first,second].forEach(function(n){cards[n].textContent='?';cards[n].setAttribute('aria-label',T('card')+' '+(n+1))});game.open=[];game.locked=false},800);
+  }
+}
+function finishGame(){
+  if(!game||game.finished)return;game.finished=true;xp+=20;upd();
+  var result=game.type==='memory'?T('moves')+': '+game.moves:T('score')+': '+game.score+' / 5';
+  document.getElementById('dc').innerHTML='<div class="game-stage"><h3>'+T('completed')+'</h3><p>'+game.name+'</p><div class="game-question">'+result+'</div><p>'+T('xpNote')+'</p><div class="game-actions"><button type="button" class="btn" onclick="play(game.name)">'+T('playAgain')+'</button></div></div>';
+  document.querySelector('#dc .btn').focus();
+}
 function quest(){if(done<3){done++;xp+=40;upd();document.getElementById('qn').textContent=done+'/3';document.getElementById('qb').style.width=Math.round(done/3*100)+'%'}}
 document.getElementById('nav').onclick=function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(document.querySelectorAll('section'),function(s){s.classList.toggle('on',s.id===b.dataset.t)});[].forEach.call(document.querySelectorAll('.side button'),function(x){x.classList.toggle('on',x===b);if(x===b)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});window.scrollTo(0,0)};
 var I={
@@ -88,6 +152,15 @@ zh:{tagline:'玩游戏，学知识。',hero:'玩游戏，学知识。',heroDesc:
 ko:{tagline:'게임하며 배워요.',hero:'게임하며 배워요.',heroDesc:'매일 새로운 것을 배울 수 있는 게임을 찾아보세요.',introNote:'놀고 탐험하는 세상.',explore:'게임 탐색',filterHint:'주제와 연령 선택',sample:'샘플 데이터',gems:'보석',close:'닫기',empty:'일치하는 게임이 없습니다.'},
 ru:{tagline:'Играй и учись.',hero:'Играй и учись.',heroDesc:'Находите игры, с которыми можно узнавать новое каждый день.',introNote:'Мир игр и открытий.',explore:'Выбрать игру',filterHint:'Выберите тему и возраст',sample:'Демо-данные',gems:'кристаллов',close:'Закрыть',empty:'Игры не найдены.'}};
 Object.keys(EXTRA).forEach(function(lang){Object.assign(I[lang],EXTRA[lang]);I[lang].badges=I[lang].badges.replace(/[🎖🤝🎟]/gu,'').trim();});
+var GAME_TEXT={
+vi:{playNow:'Chơi ngay',comingSoon:'Sắp có',unavailable:'Trò chơi này đang được phát triển. Hãy thử các game có nhãn Chơi ngay.',mathInstructions:'Giải 5 phép tính để hoàn thành chuyến bay.',wordInstructions:'Chọn từ tiếng Anh tương ứng với từ tiếng Việt. Có 5 câu hỏi.',memoryInstructions:'Lật hai thẻ để tìm 6 cặp giống nhau.',round:'Câu',score:'Điểm',correct:'Chính xác!',incorrect:'Chưa đúng. Đáp án:',next:'Tiếp theo',seeResult:'Xem kết quả',pairs:'Số cặp',moves:'Lượt lật',card:'Thẻ',match:'Tìm được một cặp!',tryAgain:'Chưa khớp, thử lại nhé.',completed:'Hoàn thành!',xpNote:'+20 XP minh họa cho lượt chơi này. Điểm chỉ lưu trong phiên hiện tại.',playAgain:'Chơi lại'},
+en:{playNow:'Play now',comingSoon:'Coming soon',unavailable:'This game is in development. Try a game marked Play now.',mathInstructions:'Solve 5 equations to complete your flight.',wordInstructions:'Choose the English word for the Vietnamese word. There are 5 questions.',memoryInstructions:'Turn over two cards to find 6 matching pairs.',round:'Question',score:'Score',correct:'Correct!',incorrect:'Not quite. Answer:',next:'Next',seeResult:'See result',pairs:'Pairs',moves:'Moves',card:'Card',match:'A match!',tryAgain:'Not a match. Try again.',completed:'Complete!',xpNote:'+20 sample XP for this round. Progress lasts only for this session.',playAgain:'Play again'},
+fr:{playNow:'Jouer',comingSoon:'À venir',unavailable:'Ce jeu est en développement. Essayez un jeu disponible.',mathInstructions:'Résolvez 5 calculs pour terminer le vol.',wordInstructions:'Choisissez le mot anglais correspondant au mot vietnamien. 5 questions.',memoryInstructions:'Retournez deux cartes pour trouver 6 paires.',round:'Question',score:'Score',correct:'Exact !',incorrect:'Incorrect. Réponse :',next:'Suivant',seeResult:'Voir le résultat',pairs:'Paires',moves:'Coups',card:'Carte',match:'Une paire !',tryAgain:'Pas de paire, réessayez.',completed:'Terminé !',xpNote:'+20 XP fictifs. La progression ne dure que pendant cette session.',playAgain:'Rejouer'},
+ja:{playNow:'今すぐ遊ぶ',comingSoon:'近日公開',unavailable:'このゲームは開発中です。公開中のゲームをお試しください。',mathInstructions:'5問の計算を解いて飛行を完了しましょう。',wordInstructions:'ベトナム語に対応する英単語を選びましょう。全5問。',memoryInstructions:'カードを2枚めくり、同じ6組を見つけましょう。',round:'問題',score:'得点',correct:'正解！',incorrect:'不正解。答え：',next:'次へ',seeResult:'結果を見る',pairs:'ペア',moves:'回数',card:'カード',match:'ペア発見！',tryAgain:'違います。もう一度。',completed:'完了！',xpNote:'サンプルXPを20獲得。進行状況はこのセッション中のみ保存されます。',playAgain:'もう一度'},
+zh:{playNow:'立即玩',comingSoon:'即将推出',unavailable:'此游戏正在开发中，请尝试可玩的游戏。',mathInstructions:'解答5道算式，完成飞行。',wordInstructions:'选择与越南语单词对应的英语单词，共5题。',memoryInstructions:'翻开两张卡片，找出6对相同图案。',round:'题目',score:'得分',correct:'正确！',incorrect:'不正确。答案：',next:'下一题',seeResult:'查看结果',pairs:'配对',moves:'次数',card:'卡片',match:'找到一对！',tryAgain:'不匹配，再试一次。',completed:'完成！',xpNote:'本局获得20示例XP，进度仅在当前会话中保留。',playAgain:'再玩一次'},
+ko:{playNow:'지금 플레이',comingSoon:'출시 예정',unavailable:'개발 중인 게임입니다. 플레이 가능한 게임을 선택하세요.',mathInstructions:'계산 문제 5개를 풀어 비행을 완료하세요.',wordInstructions:'베트남어에 해당하는 영어 단어를 고르세요. 총 5문제입니다.',memoryInstructions:'카드 두 장을 뒤집어 같은 그림 6쌍을 찾으세요.',round:'문제',score:'점수',correct:'정답!',incorrect:'오답입니다. 정답:',next:'다음',seeResult:'결과 보기',pairs:'짝',moves:'횟수',card:'카드',match:'짝을 찾았어요!',tryAgain:'다릅니다. 다시 시도하세요.',completed:'완료!',xpNote:'이번 판에 샘플 XP 20 획득. 진행 상황은 현재 세션에만 유지됩니다.',playAgain:'다시 플레이'},
+ru:{playNow:'Играть',comingSoon:'Скоро',unavailable:'Игра находится в разработке. Попробуйте доступные игры.',mathInstructions:'Решите 5 примеров, чтобы завершить полёт.',wordInstructions:'Выберите английский перевод вьетнамского слова. Всего 5 вопросов.',memoryInstructions:'Переворачивайте по две карточки и найдите 6 пар.',round:'Вопрос',score:'Счёт',correct:'Верно!',incorrect:'Неверно. Ответ:',next:'Далее',seeResult:'Результат',pairs:'Пары',moves:'Ходы',card:'Карточка',match:'Пара найдена!',tryAgain:'Не совпало, попробуйте ещё.',completed:'Готово!',xpNote:'+20 демонстрационных XP. Прогресс сохраняется только в текущей сессии.',playAgain:'Играть снова'}};
+Object.keys(GAME_TEXT).forEach(function(lang){Object.assign(I[lang],GAME_TEXT[lang])});
 var LANG="vi";
 function T(k){return (I[LANG]&&I[LANG][k])||I.vi[k]||k}
 function setL(l){LANG=l;document.documentElement.lang=l;document.getElementById('lang').value=l;document.getElementById('q').setAttribute('aria-label',T('ph'));try{localStorage.setItem("g9k_lang",l)}catch(e){}
