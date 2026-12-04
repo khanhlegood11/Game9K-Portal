@@ -2,83 +2,64 @@
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Game9K — Chơi game, học thật</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Chivo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
---bg:#0b1d3a;--side:#08152b;--panel:#13294f;--line:#22407a;--tx:#fff;--mut:#9fb3d6;--acc:#00e5a0;--hot:#ff4f8b;--sun:#ffc531}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eaf1ff;--side:#fff;--panel:#fff;--line:#d3def5;--tx:#0b1d3a;--mut:#51648a}}
-:root[data-theme="dark"]{--bg:#0b1d3a}
-html{color-scheme:dark light}*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "Nunito",system-ui,-apple-system,"Segoe UI",sans-serif}
-button{font:inherit;cursor:pointer}
-.side{position:fixed;left:0;top:0;bottom:0;width:76px;background:var(--side);display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 0;z-index:6}
-.side .lg{font-weight:900;font-size:15px;color:var(--acc);margin-bottom:8px}
-.side button{width:60px;border:0;background:none;color:var(--mut);border-radius:14px;padding:8px 0;font-size:10px;font-weight:700}
-.side button span{display:block;font-size:22px}
-.side button.on,.side button:hover{background:var(--panel);color:var(--tx)}
-.wrap{margin-left:76px}
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:12px;align-items:center;padding:12px 20px}
-.top input{flex:1;max-width:520px;border:2px solid var(--line);background:var(--panel);color:var(--tx);border-radius:99px;padding:10px 18px;font:inherit}
-.me{margin-left:auto;display:flex;gap:10px;background:var(--panel);border-radius:99px;padding:7px 14px;font-weight:800;font-size:13px;white-space:nowrap}
-.btn{border:0;border-radius:99px;background:var(--acc);color:#04251a;font-weight:900;padding:9px 18px}
-main{padding:4px 20px 40px}
-section{display:none}section.on{display:block}
-.pills{display:flex;gap:8px;overflow-x:auto;padding:6px 0 14px}
-.pill{flex:none;border:2px solid var(--line);background:none;color:var(--tx);border-radius:99px;padding:6px 14px;font-weight:800;font-size:13px}
-.pill.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));grid-auto-rows:130px;grid-auto-flow:dense;gap:12px}
-.t{position:relative;border-radius:18px;overflow:hidden;display:grid;place-items:center;font-size:48px;cursor:pointer;transition:transform .15s}
-.t.big{grid-column:span 2;grid-row:span 2;font-size:96px}
-.t:hover{transform:scale(1.05);z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.4)}
-.t .nm{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 7px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:13px;font-weight:800;color:#fff;text-align:center}
-.t .ck{position:absolute;top:7px;left:7px;background:var(--acc);color:#04251a;font-size:10px;font-weight:900;border-radius:99px;padding:1px 7px}
-.t .ag{position:absolute;top:7px;right:7px;background:rgba(0,0,0,.55);color:#fff;font-size:10px;font-weight:800;border-radius:8px;padding:1px 6px}
-h2{margin:22px 0 10px;font-size:20px;font-weight:900}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.box{background:var(--panel);border-radius:18px;padding:16px}
-.bar{height:12px;background:var(--line);border-radius:9px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--acc)}
-.big2{font-size:30px;font-weight:900}
-.k{border-radius:16px;padding:14px;margin-bottom:10px;text-align:center;color:#fff}
-.k span{display:inline-block;background:rgba(255,255,255,.16);border-radius:9px;padding:4px 11px;margin:3px;font-size:12px;font-weight:800}
-dialog{background:var(--panel);color:var(--tx);border:0;border-radius:20px;max-width:440px;width:90%}dialog::backdrop{background:rgba(0,0,0,.65)}
-@media(max-width:640px){.side{top:auto;flex-direction:row;width:100%;height:62px;justify-content:space-around;padding:4px 0;padding-bottom:env(safe-area-inset-bottom,0px)}.side .lg{display:none}.wrap{margin-left:0;padding-bottom:76px}.me{display:none}.grid{grid-template-columns:repeat(3,1fr)}.t.big{grid-column:span 2}}
-i{font-style:normal}.me+select,#lang{border:2px solid var(--line);background:var(--panel);color:var(--tx);border-radius:99px;padding:8px 10px;font:inherit;font-weight:700}
+/* Game9K redesign · Arcade, ember/grille · App screen for discovering educational games.
+   Existing catalog, sample progress and prototype interactions retained; no new claims. */
+:root{--bg:#171019;--side:#100c13;--panel:#211925;--panel2:#2b202e;--line:#514252;--tx:#f7eef7;--mut:#c1afc0;--acc:#f27b48;--acid:#d8ed65;--dark:#171019;--white:#fff;--overlay:rgba(8,5,10,.8);--tile-shade:rgba(8,5,10,.48);--font-body:Chivo,system-ui,-apple-system,"Segoe UI",sans-serif;--font-display:Bungee,Impact,system-ui,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}html{color-scheme:dark}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 var(--font-body)}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acid);outline-offset:3px}
+.side{position:fixed;inset:0 auto 0 0;width:204px;background:var(--side);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:29px 17px;z-index:6}.lg{font:400 22px/1 var(--font-display);color:var(--tx);letter-spacing:0;padding:0 10px 36px}.lg b{color:var(--acc)}.side button{width:100%;min-height:46px;border:0;border-left:3px solid transparent;background:transparent;color:var(--mut);text-align:left;padding:10px 13px;font-weight:700}.side button.on,.side button:hover{background:var(--panel2);border-left-color:var(--acc);color:var(--tx)}.side-note{margin:auto 10px 0;color:var(--mut);font-size:12px;line-height:1.5}.side-note strong{display:block;color:var(--acid);font-size:13px}
+.wrap{margin-left:204px}.top{min-height:80px;display:flex;align-items:center;gap:14px;padding:15px clamp(24px,4vw,64px);border-bottom:1px solid var(--line);background:var(--bg)}.search{position:relative;flex:1;max-width:420px}.search:before{content:'⌕';position:absolute;top:7px;left:14px;font-size:25px;line-height:1;color:var(--mut);pointer-events:none}.top input{width:100%;min-height:46px;border:1px solid var(--line);background:var(--panel);color:var(--tx);border-radius:3px;padding:10px 12px 10px 42px}.top input::placeholder{color:var(--mut)}.top select{min-height:46px;max-width:140px;border:1px solid var(--line);background:var(--panel);color:var(--tx);border-radius:3px;padding:8px 10px}.me{margin-left:auto;display:flex;align-items:center;gap:12px;font-size:12px;color:var(--mut);white-space:nowrap}.me strong{color:var(--tx)}.btn{min-height:44px;border:2px solid var(--acc);border-radius:3px;background:var(--acc);color:var(--dark);font-weight:900;padding:9px 17px;box-shadow:4px 4px 0 var(--acid);transition:transform .12s,box-shadow .12s}.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--acid)}.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--acid)}
+main{max-width:1600px;margin:auto;padding:0 clamp(24px,4vw,64px) 70px}section{display:none}section.on{display:block}.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,.38fr);gap:30px;align-items:end;padding:54px 0 42px;border-bottom:1px solid var(--line)}.intro h1{font:400 clamp(40px,5vw,72px)/1.08 var(--font-display);letter-spacing:0;margin:0;max-width:800px;overflow-wrap:break-word;text-shadow:-1px 0 var(--acc),1px 0 var(--acid)}.intro p{max-width:560px;color:var(--mut);font-size:16px;margin:15px 0 0}.intro-mark{border-left:2px solid var(--acc);padding:4px 0 4px 20px;color:var(--mut);font-size:13px}.intro-mark strong{display:block;color:var(--acid);font-size:24px;line-height:1.2}.catalog-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:35px 0 9px}.catalog-head h2{margin:0}.catalog-head p{color:var(--mut);margin:0;font-size:13px}.filters{display:flex;flex-direction:column;gap:2px;margin-bottom:23px}.pills{display:flex;gap:8px;overflow-x:auto;padding:6px 0 8px;scrollbar-color:var(--line) transparent}.pill{flex:none;border:1px solid var(--line);background:transparent;color:var(--tx);border-radius:3px;padding:8px 12px;font-weight:700;font-size:13px}.pill.on{background:var(--acid);color:var(--dark);border-color:var(--acid)}.pill:hover:not(.on){border-color:var(--acid)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.t{position:relative;min-width:0;min-height:206px;display:flex;flex-direction:column;align-items:stretch;text-align:left;border:1px solid var(--line);border-radius:3px;padding:0;background:var(--panel);color:var(--tx);overflow:hidden;transition:transform .12s,border-color .12s}.t:hover{transform:translateY(-3px);border-color:var(--acid)}.tile-art{position:relative;display:flex;align-items:end;min-height:132px;padding:18px;background:linear-gradient(var(--tile-shade),var(--tile-shade)),var(--tile);overflow:hidden}.tile-art:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 3px,var(--overlay) 4px 5px);opacity:.13;pointer-events:none}.tile-num{font:400 50px/1 var(--font-display);color:var(--white);opacity:.9}.tile-top{position:absolute;top:13px;left:14px;right:14px;display:flex;justify-content:space-between;gap:6px;color:var(--white);font-size:11px;font-weight:900;z-index:1}.tile-top span{background:var(--overlay);padding:4px 7px}.tile-body{padding:13px 15px 15px;display:flex;flex-direction:column;gap:3px}.nm{font-size:15px;font-weight:900;line-height:1.25}.tile-cat{font-size:12px;color:var(--mut)}.empty{grid-column:1/-1;padding:30px 0;color:var(--mut)}
+h2{margin:45px 0 18px;font-size:27px;line-height:1.1;font-weight:900;letter-spacing:-.02em}h3{line-height:1.2}.section-desc{color:var(--mut);max-width:660px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}.box{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:22px;line-height:1.6}.box b{color:var(--tx)}.bar{height:9px;background:var(--line);overflow:hidden;margin:13px 0}.bar i{display:block;height:100%;background:var(--acid)}.big2{font-size:32px;font-weight:900;color:var(--acid);margin:8px 0}.k{border-left:4px solid var(--acc);background:var(--panel);padding:20px;margin-bottom:10px}.k:nth-of-type(2){border-color:var(--acid)}.k b{font-size:19px}.k span{display:inline-block;padding:7px 16px 0 0;color:var(--mut);font-size:12px;font-weight:700}.sample-note{color:var(--mut);font-size:12px}.no-js{padding:16px;background:var(--acid);color:var(--dark)}
+dialog{background:var(--panel);color:var(--tx);border:1px solid var(--line);border-radius:3px;max-width:440px;width:calc(100% - 32px);padding:25px}dialog::backdrop{background:var(--overlay)}dialog p{color:var(--mut)}i{font-style:normal}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.me{display:none}.top select{margin-left:auto}}
+@media(max-width:700px){.side{inset:auto 0 0;width:100%;height:auto;min-height:66px;flex-direction:row;justify-content:space-around;align-items:stretch;padding:5px 4px calc(5px + env(safe-area-inset-bottom,0px));border-right:0;border-top:1px solid var(--line)}.side .lg,.side-note{display:none}.side button{width:auto;flex:1;min-width:0;min-height:51px;text-align:center;border-left:0;border-top:3px solid transparent;padding:6px 2px;font-size:11px;line-height:1.2}.side button.on,.side button:hover{border-left:0;border-top-color:var(--acc)}.wrap{margin-left:0;padding-bottom:80px}.top{padding:12px 18px;gap:8px;flex-wrap:wrap}.search{max-width:none;flex:1 1 100%;order:2}.top select{margin-left:0;flex:1}.top .btn{min-height:42px}.intro{grid-template-columns:1fr;padding:37px 0 28px;gap:20px}.intro h1{font-size:clamp(36px,10vw,54px)}.intro-mark{display:none}main{padding:0 18px 40px}.catalog-head{margin-top:27px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.t{min-height:180px}.tile-art{min-height:110px}.tile-num{font-size:39px}.tile-body{padding:12px}.nm{font-size:14px}h2{font-size:24px}}
+@media(max-width:350px){.grid{grid-template-columns:1fr}.side button{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<aside class="side" id="nav"><div class="lg">G9K</div>
-<button class="on" data-t="home"><span>🏠</span><i data-i="home">Trang chủ</i></button>
-<button data-t="new"><span>✨</span><i data-i="new">Mới</i></button>
-<button data-t="loyal"><span>🔥</span><i data-i="loy">Chuỗi</i></button>
-<button data-t="launch"><span>🚀</span><i data-i="launch">Launchpad</i></button>
-<button data-t="culture"><span>🧭</span><i data-i="k9">9K</i></button></aside>
+<noscript><div class="no-js"><strong>Danh mục trò chơi</strong><p>Toán Phi Thuyền, Từ Vựng Rừng Xanh, Bác Sĩ Nhí, Lịch Sử Thời Gian, Phòng Hóa Học, Code Pirates, Tài Chính 101, Đấu Trường Logic, Cờ Tỷ Phú, Pixel Biology, Speed English, Thành Phố Xanh, Marketing Tycoon và Gesture Fit.</p><p>Bật JavaScript để tìm kiếm và sử dụng các chức năng của bản mẫu.</p></div></noscript>
+<aside class="side" id="nav" aria-label="Điều hướng chính"><div class="lg">GAME<b>9K</b></div>
+<button class="on" data-t="home" aria-current="page"><i data-i="home">Trang chủ</i></button>
+<button data-t="new"><i data-i="new">Mới</i></button>
+<button data-t="loyal"><i data-i="loy">Chuỗi</i></button>
+<button data-t="launch"><i data-i="launch">Launchpad</i></button>
+<button data-t="culture"><i data-i="k9">9K</i></button>
+<div class="side-note"><strong>Game9K</strong><span data-i="tagline">Chơi game, học thật.</span></div></aside>
 <div class="wrap">
-<div class="top"><input id="q" data-ip="ph" placeholder="Tìm game, kỹ năng, chủ đề…" oninput="draw()"><select id="lang" onchange="setL(this.value)"><option value="vi">Tiếng Việt</option><option value="en">English</option><option value="fr">Français</option><option value="ja">日本語</option><option value="zh">中文</option><option value="ko">한국어</option><option value="ru">Русский</option></select><div class="me">🔥 <span id="st">7</span> · ⚡ <span id="xp">1.240</span> · 💎 35</div><button class="btn" data-i="login" onclick="modal('<h3>'+T('login')+'</h3>')">Đăng nhập</button></div>
+<header class="top"><div class="search"><input id="q" type="search" data-ip="ph" aria-label="Tìm game, kỹ năng, chủ đề" placeholder="Tìm game, kỹ năng, chủ đề…" oninput="draw()"></div><select id="lang" aria-label="Ngôn ngữ" onchange="setL(this.value)"><option value="vi">Tiếng Việt</option><option value="en">English</option><option value="fr">Français</option><option value="ja">日本語</option><option value="zh">中文</option><option value="ko">한국어</option><option value="ru">Русский</option></select><div class="me"><span><strong id="st">7</strong> <span data-i="days">ngày</span></span><span><strong id="xp">1.240</strong> XP</span><span><strong>35</strong> <span data-i="gems">kim cương</span></span></div><button class="btn" data-i="login" onclick="modal('<h3>'+T('login')+'</h3>')">Đăng nhập</button></header>
 <main>
 <section id="home" class="on">
-<div class="pills" id="pc"></div>
-<div class="pills" id="pa"></div>
-<div class="grid" id="g"></div>
+<div class="intro"><div><h1 data-i="hero">Chơi game. Học thật.</h1><p data-i="heroDesc">Khám phá những trò chơi giúp bạn học thêm điều mới, mỗi ngày một chút.</p></div><div class="intro-mark"><strong>GAME9K</strong><span data-i="introNote">Một thế giới để chơi và khám phá.</span></div></div>
+<div class="catalog-head"><h2 data-i="explore">Khám phá trò chơi</h2><p data-i="filterHint">Chọn chủ đề và độ tuổi</p></div>
+<div class="filters"><div class="pills" id="pc" aria-label="Chủ đề"></div><div class="pills" id="pa" aria-label="Độ tuổi"></div></div>
+<div class="grid" id="g" aria-live="polite"></div>
 </section>
 <section id="new"><h2 data-i="newT">Mới qua kiểm duyệt</h2><div class="grid" id="g2"></div></section>
-<section id="loyal"><h2 data-i="journey">Hành trình của bạn</h2><div class="cards">
-<div class="box"><div data-i="streakLbl">Chuỗi ngày</div><div class="big2">🔥 7 <i data-i="days">ngày</i></div><small style="color:var(--mut)" data-i="streakNote">Chơi 1 màn mỗi ngày. Dùng 💎 để đóng băng chuỗi.</small></div>
+<section id="loyal"><h2 data-i="journey">Hành trình của bạn</h2><p class="sample-note" data-i="sample">Dữ liệu minh họa</p><div class="cards">
+<div class="box"><div data-i="streakLbl">Chuỗi ngày</div><div class="big2">7 <i data-i="days">ngày</i></div><small style="color:var(--mut)" data-i="streakNote">Chơi 1 màn mỗi ngày. Dùng kim cương để đóng băng chuỗi.</small></div>
 <div class="box"><div><span data-i="quest">Nhiệm vụ hôm nay: 3 màn bất kỳ</span> <b id="qn">1/3</b></div><div class="bar"><i id="qb" style="width:33%"></i></div><button class="btn" data-i="plus" onclick="quest()">+1 màn (+40 XP)</button></div>
 <div class="box"><div data-i="league">Giải đấu tuần · Bạc</div><p>1. Minh Anh 1.820<br>2. Hải Đăng 1.575<br>3. <b><i data-i="you">Bạn</i> <span id="lx">1.240</span></b></p></div>
-<div class="box" data-i="badges">🎖 Tò mò · 🤝 Giữ lời hứa · 🎟 Early Access Launchpad (cấp Vàng)</div></div></section>
-<section id="launch"><h2>Game9K Launchpad</h2><p style="color:var(--mut)" data-i="lpD">Mỗi phiên bản game ứng với một vòng gọi vốn. Đạt mốc là mở khóa bản kế tiếp. Số liệu minh họa.</p><div class="cards" id="lp"></div></section>
+<div class="box" data-i="badges">Tò mò · Giữ lời hứa · Early Access Launchpad (cấp Vàng)</div></div></section>
+<section id="launch"><h2>Game9K Launchpad</h2><p class="section-desc" data-i="lpD">Mỗi phiên bản game ứng với một vòng gọi vốn. Đạt mốc là mở khóa bản kế tiếp. Số liệu minh họa.</p><div class="cards" id="lp"></div></section>
 <section id="culture"><h2 data-i="cult">Triết lý GAME9K</h2>
-<div class="k" style="background:#1b3a5c"><b>K1 · KNOW</b><br><span>KNOWLEDGE</span><span>KREATIVITY</span><span>KURIOSITY</span></div>
-<div class="k" style="background:#1c5236"><b>K2 · KINSHIP</b><br><span>KINDNESS</span><span>KEEP PROMISES</span><span>KAIZEN</span></div>
-<div class="k" style="background:#4a3468"><b>K3 · KREATE</b><br><span>KINETIC</span><span>KATALYST</span><span>KINGDOM</span></div></section>
+<div class="k"><b>K1 / KNOW</b><br><span>KNOWLEDGE</span><span>KREATIVITY</span><span>KURIOSITY</span></div>
+<div class="k"><b>K2 / KINSHIP</b><br><span>KINDNESS</span><span>KEEP PROMISES</span><span>KAIZEN</span></div>
+<div class="k"><b>K3 / KREATE</b><br><span>KINETIC</span><span>KATALYST</span><span>KINGDOM</span></div></section>
 </main></div>
-<dialog id="dlg"><div id="dc"></div><p style="text-align:right"><button class="btn" onclick="dlg.close()">Đóng</button></p></dialog>
+<dialog id="dlg" aria-label="Game9K"><div id="dc"></div><p style="text-align:right"><button class="btn" data-i="close" onclick="dlg.close()">Đóng</button></p></dialog>
 <script>
 var G=[["Toán Phi Thuyền","🚀","Toán","12+","#3b5bff",1],["Từ Vựng Rừng Xanh","🌳","Ngôn ngữ","12+","#12a36a",0],["Bác Sĩ Nhí","🩺","Sức khỏe","12+","#ff4f8b",0],["Lịch Sử Thời Gian","⏳","Lịch sử","12+","#d9822b",0],["Phòng Hóa Học","🧪","Khoa học","16+","#13a3b8",0],["Code Pirates","🏴‍☠️","Lập trình","16+","#8a3ffc",1],["Tài Chính 101","💰","Kỹ năng","18+","#2e8b57",0],["Đấu Trường Logic","🧩","Logic","12+","#e8523a",0],["Cờ Tỷ Phú","♟️","Chiến thuật","18+","#455a8a",0],["Pixel Biology","🧬","Khoa học","12+","#00a884",0],["Speed English","⚡","Ngôn ngữ","16+","#e6a800",0],["Thành Phố Xanh","🏙️","Chiến thuật","16+","#3d7bd9",0],["Marketing Tycoon","📈","Kỹ năng","18+","#c03a7a",0],["Gesture Fit","🖐️","Sức khỏe","12+","#6a4fe0",0]];
 var cat="Tất cả",age="Mọi tuổi";
 var cats=["Tất cả","Toán","Ngôn ngữ","Khoa học","Lập trình","Logic","Chiến thuật","Kỹ năng","Sức khỏe","Lịch sử"],ages=["Mọi tuổi","12+","16+","18+"];
-function pills(id,list,cur,fn){document.getElementById(id).innerHTML=list.map(function(x){return '<button class="pill'+(x===cur?' on':'')+'" onclick="'+fn+'(\''+x+'\')">'+T('x:'+x)+'</button>'}).join('')}
-function tile(g){return '<div class="t'+(g[5]?' big':'')+'" style="background:'+g[4]+'" onclick="play(\''+g[0]+'\')"><span class="ck">✔ 9K</span><span class="ag">'+g[3]+'</span>'+g[1]+'<div class="nm">'+g[0]+'</div></div>'}
+function pills(id,list,cur,fn){document.getElementById(id).innerHTML=list.map(function(x){return '<button class="pill'+(x===cur?' on':'')+'" aria-pressed="'+(x===cur)+'" onclick="'+fn+'(\''+x+'\')">'+T('x:'+x)+'</button>'}).join('')}
+function tile(g){var number=String(G.findIndex(function(item){return item[0]===g[0]})+1).padStart(2,'0');return '<button type="button" class="t" style="--tile:'+g[4]+'" onclick="play(\''+g[0]+'\')"><span class="tile-art"><span class="tile-top"><span>9K</span><span>'+g[3]+'</span></span><span class="tile-num">'+number+'</span></span><span class="tile-body"><span class="nm">'+g[0]+'</span><span class="tile-cat">'+T('x:'+g[2])+'</span></span></button>'}
 function draw(){var s=document.getElementById('q').value.toLowerCase();pills('pc',cats,cat,'setC');pills('pa',ages,age,'setA');
 var L=G.filter(function(g){return(cat==="Tất cả"||g[2]===cat)&&(age==="Mọi tuổi"||g[3]===age)&&(g[0]+g[2]).toLowerCase().indexOf(s)>-1});
-document.getElementById('g').innerHTML=L.length?L.map(tile).join(''):'<p>Không có game phù hợp.</p>';
+document.getElementById('g').innerHTML=L.length?L.map(tile).join(''):'<p class="empty">'+T('empty')+'</p>';
 document.getElementById('g2').innerHTML=G.slice().reverse().map(function(g){return tile(g.slice(0,5).concat([0]))}).join('')}
 function setC(x){cat=x;draw()}function setA(x){age=x;draw()}
 var R=[["Mầm Chữ","v0.3 Beta","r1",42,60,"u1"],["Khu Vườn Hóa Học","v0.5 Alpha","r2",88,120,"u2"],["Hành Tinh Gen","v1.0","r3",15,300,"u3"]];
@@ -88,7 +69,7 @@ function fmt(n){return n.toLocaleString('vi-VN')}function upd(){document.getElem
 function modal(h){document.getElementById('dc').innerHTML=h;dlg.showModal()}
 function play(n){xp+=20;upd();modal('<h3>▶ '+n+'</h3><p>'+T('play')+'</p><b>+20 XP</b>')}
 function quest(){if(done<3){done++;xp+=40;upd();document.getElementById('qn').textContent=done+'/3';document.getElementById('qb').style.width=Math.round(done/3*100)+'%'}}
-document.getElementById('nav').onclick=function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(document.querySelectorAll('section'),function(s){s.classList.toggle('on',s.id===b.dataset.t)});[].forEach.call(document.querySelectorAll('.side button'),function(x){x.classList.toggle('on',x===b)});window.scrollTo(0,0)};
+document.getElementById('nav').onclick=function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(document.querySelectorAll('section'),function(s){s.classList.toggle('on',s.id===b.dataset.t)});[].forEach.call(document.querySelectorAll('.side button'),function(x){x.classList.toggle('on',x===b);if(x===b)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});window.scrollTo(0,0)};
 var I={
 vi:{home:"Trang chủ",new:"Mới",loy:"Chuỗi",launch:"Launchpad",k9:"9K",ph:"Tìm game, kỹ năng, chủ đề…",login:"Đăng nhập",newT:"Mới qua kiểm duyệt",journey:"Hành trình của bạn",cult:"Triết lý GAME9K",lpD:"Mỗi phiên bản game ứng với một vòng gọi vốn. Đạt mốc là mở khóa bản kế tiếp. Số liệu minh họa.",streakLbl:"Chuỗi ngày",days:"ngày",streakNote:"Chơi 1 màn mỗi ngày. Dùng 💎 để đóng băng chuỗi.",quest:"Nhiệm vụ hôm nay: 3 màn bất kỳ",plus:"+1 màn (+40 XP)",league:"Giải đấu tuần · Bạc",you:"Bạn",badges:"🎖 Tò mò · 🤝 Giữ lời hứa · 🎟 Early Access Launchpad (cấp Vàng)",support:"Ủng hộ",r1:"Vòng Hạt giống",r2:"Vòng Tiền hạt giống",r3:"Vòng A",u1:"Mở khóa: màn nhân chia",u2:"Mở khóa: chế độ 2 người",u3:"Mở khóa: bản di động",play:"Bản mẫu giao diện. Game sẽ chạy trong khung này và gửi điểm về hệ thống XP.","x:Tất cả":"Tất cả","x:Toán":"Toán","x:Ngôn ngữ":"Ngôn ngữ","x:Khoa học":"Khoa học","x:Lập trình":"Lập trình","x:Logic":"Logic","x:Chiến thuật":"Chiến thuật","x:Kỹ năng":"Kỹ năng","x:Sức khỏe":"Sức khỏe","x:Lịch sử":"Lịch sử","x:Mọi tuổi":"Mọi tuổi","x:12+":"12+","x:16+":"16+","x:18+":"18+"},
 en:{home:"Home",new:"New",loy:"Streak",launch:"Launchpad",k9:"9K",ph:"Search games, skills, topics…",login:"Log in",newT:"Newly approved",journey:"Your journey",cult:"GAME9K philosophy",lpD:"Each game version matches one funding round. Hit the goal to unlock the next version. Sample data.",streakLbl:"Day streak",days:"days",streakNote:"Play one level a day. Use 💎 to freeze your streak.",quest:"Today's quest: any 3 levels",plus:"+1 level (+40 XP)",league:"Weekly league · Silver",you:"You",badges:"🎖 Curious · 🤝 Keep Promises · 🎟 Launchpad Early Access (Gold)",support:"Back it",r1:"Seed round",r2:"Pre-seed round",r3:"Series A",u1:"Unlocks: multiplication levels",u2:"Unlocks: 2-player mode",u3:"Unlocks: mobile version",play:"UI prototype. The game will run in this frame and send scores to the XP system.","x:Tất cả":"All","x:Toán":"Math","x:Ngôn ngữ":"Languages","x:Khoa học":"Science","x:Lập trình":"Coding","x:Logic":"Logic","x:Chiến thuật":"Strategy","x:Kỹ năng":"Skills","x:Sức khỏe":"Health","x:Lịch sử":"History","x:Mọi tuổi":"All ages"},
@@ -97,9 +78,19 @@ ja:{home:"ホーム",new:"新着",loy:"連続",launch:"Launchpad",k9:"9K",ph:"�
 zh:{home:"首页",new:"最新",loy:"连续",launch:"Launchpad",k9:"9K",ph:"搜索游戏、技能、主题…",login:"登录",newT:"新通过审核",journey:"你的旅程",cult:"GAME9K 理念",lpD:"每个游戏版本对应一轮融资。达成目标即可解锁下一版本。示例数据。",streakLbl:"连续天数",days:"天",streakNote:"每天玩一关。可用 💎 冻结连续记录。",quest:"今日任务：任意 3 关",plus:"+1 关 (+40 XP)",league:"每周联赛 · 白银",you:"你",badges:"🎖 好奇 · 🤝 守信 · 🎟 Launchpad 抢先体验（黄金）",support:"支持",r1:"种子轮",r2:"天使前轮",r3:"A 轮",u1:"解锁：乘除法关卡",u2:"解锁：双人模式",u3:"解锁：手机版",play:"界面原型。游戏将在此框内运行，并把得分发送到 XP 系统。","x:Tất cả":"全部","x:Toán":"数学","x:Ngôn ngữ":"语言","x:Khoa học":"科学","x:Lập trình":"编程","x:Logic":"逻辑","x:Chiến thuật":"策略","x:Kỹ năng":"技能","x:Sức khỏe":"健康","x:Lịch sử":"历史","x:Mọi tuổi":"所有年龄"},
 ko:{home:"홈",new:"신규",loy:"연속",launch:"Launchpad",k9:"9K",ph:"게임, 스킬, 주제 검색…",login:"로그인",newT:"새로 승인된 게임",journey:"나의 여정",cult:"GAME9K 철학",lpD:"게임 버전마다 투자 라운드가 대응됩니다. 목표를 달성하면 다음 버전이 열립니다. 샘플 데이터.",streakLbl:"연속 일수",days:"일",streakNote:"하루에 한 스테이지를 플레이하세요. 💎로 연속 기록을 보호할 수 있어요.",quest:"오늘의 퀘스트: 아무 3스테이지",plus:"+1 스테이지 (+40 XP)",league:"주간 리그 · 실버",you:"나",badges:"🎖 호기심 · 🤝 약속 지키기 · 🎟 Launchpad 얼리 액세스(골드)",support:"후원하기",r1:"시드 라운드",r2:"프리시드 라운드",r3:"시리즈 A",u1:"해금: 곱셈·나눗셈 스테이지",u2:"해금: 2인 모드",u3:"해금: 모바일 버전",play:"UI 시제품입니다. 게임이 이 프레임에서 실행되고 점수를 XP 시스템으로 보냅니다.","x:Tất cả":"전체","x:Toán":"수학","x:Ngôn ngữ":"언어","x:Khoa học":"과학","x:Lập trình":"코딩","x:Logic":"논리","x:Chiến thuật":"전략","x:Kỹ năng":"스킬","x:Sức khỏe":"건강","x:Lịch sử":"역사","x:Mọi tuổi":"전 연령"},
 ru:{home:"Главная",new:"Новое",loy:"Серия",launch:"Launchpad",k9:"9K",ph:"Поиск игр, навыков, тем…",login:"Войти",newT:"Недавно одобренные",journey:"Ваш путь",cult:"Философия GAME9K",lpD:"Каждой версии игры соответствует раунд финансирования. Достигните цели, чтобы открыть следующую версию. Демо-данные.",streakLbl:"Серия дней",days:"дн.",streakNote:"Проходите один уровень в день. Используйте 💎, чтобы заморозить серию.",quest:"Задание дня: любые 3 уровня",plus:"+1 уровень (+40 XP)",league:"Недельная лига · Серебро",you:"Вы",badges:"🎖 Любознательность · 🤝 Держать слово · 🎟 Ранний доступ к Launchpad (Золото)",support:"Поддержать",r1:"Посевной раунд",r2:"Предпосевной раунд",r3:"Серия A",u1:"Откроет: уровни умножения",u2:"Откроет: режим на двоих",u3:"Откроет: мобильную версию",play:"Прототип интерфейса. Игра будет запускаться в этом окне и отправлять очки в систему XP.","x:Tất cả":"Все","x:Toán":"Математика","x:Ngôn ngữ":"Языки","x:Khoa học":"Наука","x:Lập trình":"Код","x:Logic":"Логика","x:Chiến thuật":"Стратегия","x:Kỹ năng":"Навыки","x:Sức khỏe":"Здоровье","x:Mọi tuổi":"Любой возраст","x:Lịch sử":"История"}};
+
+var EXTRA={
+vi:{tagline:'Chơi game, học thật.',hero:'Chơi game. Học thật.',heroDesc:'Khám phá những trò chơi giúp bạn học thêm điều mới, mỗi ngày một chút.',introNote:'Một thế giới để chơi và khám phá.',explore:'Khám phá trò chơi',filterHint:'Chọn chủ đề và độ tuổi',sample:'Dữ liệu minh họa',gems:'kim cương',close:'Đóng',empty:'Không có game phù hợp.'},
+en:{tagline:'Play games, learn for real.',hero:'Play games. Learn for real.',heroDesc:'Discover games that help you learn something new, a little every day.',introNote:'A world to play and explore.',explore:'Explore games',filterHint:'Choose a topic and age',sample:'Sample data',gems:'gems',close:'Close',empty:'No matching games.'},
+fr:{tagline:'Jouer et apprendre.',hero:'Jouer. Apprendre.',heroDesc:'Découvrez des jeux pour apprendre un peu chaque jour.',introNote:'Un monde à découvrir.',explore:'Explorer les jeux',filterHint:'Choisissez un sujet et un âge',sample:'Données fictives',gems:'gemmes',close:'Fermer',empty:'Aucun jeu trouvé.'},
+ja:{tagline:'遊んで、学ぼう。',hero:'遊んで、学ぼう。',heroDesc:'毎日少しずつ新しいことを学べるゲームを見つけよう。',introNote:'遊びと発見の世界。',explore:'ゲームを探す',filterHint:'テーマと年齢を選択',sample:'サンプルデータ',gems:'ジェム',close:'閉じる',empty:'ゲームが見つかりません。'},
+zh:{tagline:'玩游戏，学知识。',hero:'玩游戏，学知识。',heroDesc:'发现每天都能学到新知识的游戏。',introNote:'探索与游戏的世界。',explore:'探索游戏',filterHint:'选择主题和年龄',sample:'示例数据',gems:'宝石',close:'关闭',empty:'没有找到游戏。'},
+ko:{tagline:'게임하며 배워요.',hero:'게임하며 배워요.',heroDesc:'매일 새로운 것을 배울 수 있는 게임을 찾아보세요.',introNote:'놀고 탐험하는 세상.',explore:'게임 탐색',filterHint:'주제와 연령 선택',sample:'샘플 데이터',gems:'보석',close:'닫기',empty:'일치하는 게임이 없습니다.'},
+ru:{tagline:'Играй и учись.',hero:'Играй и учись.',heroDesc:'Находите игры, с которыми можно узнавать новое каждый день.',introNote:'Мир игр и открытий.',explore:'Выбрать игру',filterHint:'Выберите тему и возраст',sample:'Демо-данные',gems:'кристаллов',close:'Закрыть',empty:'Игры не найдены.'}};
+Object.keys(EXTRA).forEach(function(lang){Object.assign(I[lang],EXTRA[lang]);I[lang].badges=I[lang].badges.replace(/[🎖🤝🎟]/gu,'').trim();});
 var LANG="vi";
 function T(k){return (I[LANG]&&I[LANG][k])||I.vi[k]||k}
-function setL(l){LANG=l;document.documentElement.lang=l;document.getElementById('lang').value=l;try{localStorage.setItem("g9k_lang",l)}catch(e){}
+function setL(l){LANG=l;document.documentElement.lang=l;document.getElementById('lang').value=l;document.getElementById('q').setAttribute('aria-label',T('ph'));try{localStorage.setItem("g9k_lang",l)}catch(e){}
 [].forEach.call(document.querySelectorAll('[data-i]'),function(e){e.textContent=T(e.dataset.i)});
 [].forEach.call(document.querySelectorAll('[data-ip]'),function(e){e.placeholder=T(e.dataset.ip)});
 renderLP();draw()}
